@@ -161,8 +161,26 @@ paper:
 
 book:
   icon: fa-solid fa-book
-  text: Book
+  text: 編著書
   tooltip: Book
+
+chapter:
+  text: 書籍の章
+
+commentary:
+  text: 論説・解説
+
+theory:
+  text: 理論論文
+
+letter:
+  text: レター
+
+case-report:
+  text: 症例報告
+
+protocol:
+  text: 実験プロトコル
 
 article:
   icon: fa-solid fa-newspaper

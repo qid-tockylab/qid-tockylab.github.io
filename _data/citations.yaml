@@ -273,3 +273,1203 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.64898/2026.03.10.710795
+  title: "Addition of chemotherapy to radiotherapy promotes progenitor-exhausted CD8\u207A\
+    \ T-cell clonal dominance in head and neck cancer"
+  authors:
+  - Charleen Chan Wah Hak
+  - Anton Patrikeev
+  - Antonio Rullan
+  - Emmanuel C Patin
+  - Victoria Roulstone
+  - Lisa C Hubbard
+  - Matthew Guelbert
+  - Elizabeth S Appleton
+  - Shane Foo
+  - Isaac Dean
+  - Amy Burley
+  - Joan N Kyula-Currie
+  - Holly Baldock
+  - Jen Y Lee
+  - Pablo Nenclares
+  - Hannah Nanapragasam
+  - Carmen Murano
+  - Malin Pedersen
+  - Maggie Chon U Cheang
+  - Shree Bhide
+  - Masahiro Ono
+  - Kevin J Harrington
+  - Alan A Melcher
+  publisher: bioRxiv
+  date: '2026-03-12'
+  link: https://doi.org/10.64898/2026.03.10.710795
+  type: preprint
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41590-025-02292-7
+  title: Age-dependent Zap70 expression in thymocytes regulates selection of the neonatal
+    regulatory T cell repertoire
+  authors:
+  - Brian D. Stadinski
+  - Elizabeth A. Mills
+  - Preston A. Humphries
+  - Sarah B. Cleveland
+  - Parker Dow
+  - Kaoru Murakami
+  - Yue Ru Li
+  - Masaaki Murakami
+  - Masahiro Ono
+  - Byron B. Au-Yeung
+  - Gerald P. Morris
+  - "Juan Carlos Z\xFA\xF1iga-Pfl\xFCcker"
+  - Robert A. Campbell
+  - Eric R. Griffiths
+  - Eric S. Huseby
+  - Wan-Lin Lo
+  publisher: Nature Immunology
+  date: '2025-10-07'
+  link: https://doi.org/10.1038/s41590-025-02292-7
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1158/2767-9764.crc-25-0604
+  title: Xevinapant plus Chemoradiotherapy Negatively Sculpts the Tumor-Immune Microenvironment
+    in Head and Neck Cancer
+  authors:
+  - Charleen Chan Wah Hak
+  - Emmanuel C. Patin
+  - Anton Patrikeev
+  - Annalisa Nicastri
+  - Zuza Kozik
+  - Holly Baldock
+  - Joan N. Kyula-Currie
+  - Victoria Roulstone
+  - Amarin Wongariyapak
+  - Valentina Gifford
+  - Tencho Tenev
+  - Elizabeth S. Appleton
+  - Lisa C. Hubbard
+  - Shane Foo
+  - Malin Pedersen
+  - Jyoti S. Choudhary
+  - Masahiro Ono
+  - Alan A. Melcher
+  - Antonio Rullan
+  - Kevin J. Harrington
+  publisher: Cancer Research Communications
+  date: '2025-11-27'
+  link: https://doi.org/10.1158/2767-9764.crc-25-0604
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41564-025-02006-7
+  title: Intragenic viral silencer element regulates HTLV-1 latency via RUNX complex
+    recruitment
+  authors:
+  - Kenji Sugata
+  - Akhinur Rahman
+  - Koki Niimura
+  - Kazuaki Monde
+  - Takaharu Ueno
+  - Samiul Alam Rajib
+  - Mitsuyoshi Takatori
+  - Wajihah Sakhor
+  - Md Belal Hossain
+  - Sharmin Nahar Sithi
+  - M. Ishrat Jahan
+  - Kouki Matsuda
+  - Mitsuharu Ueda
+  - Yoshihisa Yamano
+  - Terumasa Ikeda
+  - Takamasa Ueno
+  - Kiyoto Tsuchiya
+  - Yuetsu Tanaka
+  - Masahito Tokunaga
+  - Kenji Maeda
+  - Atae Utsunomiya
+  - Kazu Okuma
+  - Masahiro Ono
+  - Yorifumi Satou
+  publisher: Nature Microbiology
+  date: '2025-05-13'
+  link: https://doi.org/10.1038/s41564-025-02006-7
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2411.09386
+  title: 'TockyLocus: Quantitative Analysis Methods for Flow Cytometric Fluorescent
+    Timer Data'
+  authors:
+  - Masahiro Ono
+  publisher: arXiv
+  date: '2024-11-14'
+  link: https://doi.org/10.48550/arXiv.2411.09386
+  type: preprint
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2411.04111
+  title: 'TockyPrep: Data Preprocessing Methods for Flow Cytometric Fluorescent Timer
+    Analysis'
+  authors:
+  - Masahiro Ono
+  publisher: arXiv
+  date: '2024-11-06'
+  link: https://doi.org/10.48550/arXiv.2411.04111
+  type: preprint
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2411.00129
+  title: 'GatingTree: Pathfinding Analysis of Group-Specific Effects in Cytometry
+    Data'
+  authors:
+  - Masahiro Ono
+  publisher: arXiv
+  date: '2024-10-31'
+  link: https://doi.org/10.48550/arXiv.2411.00129
+  type: preprint
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s42003-024-06025-8
+  title: HIV-Tocky system to visualize proviral expression dynamics
+  authors:
+  - Omnia Reda
+  - Kazuaki Monde
+  - Kenji Sugata
+  - Akhinur Rahman
+  - Wajihah Sakhor
+  - Samiul Alam Rajib
+  - Sharmin Nahar Sithi
+  - Benjy Jek Yang Tan
+  - Koki Niimura
+  - Chihiro Motozono
+  - Kenji Maeda
+  - Masahiro Ono
+  - Hiroaki Takeuchi
+  - Yorifumi Satou
+  publisher: Communications Biology
+  date: '2024-03-20'
+  link: https://doi.org/10.1038/s42003-024-06025-8
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/978-1-0716-2647-4_17
+  title: Single-Cell Transcriptome Analysis of Treg
+  authors:
+  - Benjy Jek Yang Tan
+  - Masahiro Ono
+  - Yorifumi Satou
+  publisher: 'Regulatory T-Cells: Methods and Protocols (Methods in Molecular Biology,
+    vol. 2559)'
+  date: '2023-01-01'
+  link: https://doi.org/10.1007/978-1-0716-2647-4_17
+  type: chapter
+  display_date: '2023'
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/978-1-0716-2647-4
+  title: 'Regulatory T-Cells: Methods and Protocols'
+  authors:
+  - Masahiro Ono
+  publisher: Methods in Molecular Biology, vol. 2559 (Humana)
+  date: '2023-01-01'
+  link: https://doi.org/10.1007/978-1-0716-2647-4
+  type: book
+  display_date: '2023'
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3389/fimmu.2022.991928
+  title: 'HTLV-1 persistence and leukemogenesis: A game of hide-and-seek with the
+    host immune system'
+  authors:
+  - Benjy J. Y. Tan
+  - Kenji Sugata
+  - Masahiro Ono
+  - Yorifumi Satou
+  publisher: Frontiers in Immunology
+  date: '2022-10-10'
+  link: https://doi.org/10.3389/fimmu.2022.991928
+  type: review
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1101/2022.07.19.500582
+  title: Single-cell level temporal profiling of tumour-reactive T cells under immune
+    checkpoint blockade
+  authors:
+  - Jehanne Hassan
+  - Elizabeth Appleton
+  - Bahire Kalfaoglu
+  - Malin Pedersen
+  - "Jos\xE9 Almeida-Santos"
+  - Hisashi Kanemaru
+  - Nobuko Irie
+  - Shane Foo
+  - Omnia Reda
+  - Benjy J.Y. Tan
+  - Il-mi Okazaki
+  - Taku Okazaki
+  - Yorifumi Satou
+  - Kevin Harrington
+  - Alan Melcher
+  - Masahiro Ono
+  publisher: bioRxiv
+  date: '2022-07-20'
+  link: https://doi.org/10.1101/2022.07.19.500582
+  type: preprint
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/discim/kyac009
+  title: Nur77-Tempo mice reveal T cell steady state antigen recognition
+  authors:
+  - Thomas A E Elliot
+  - Emma K Jennings
+  - David A J Lecky
+  - Sophie Rouvray
+  - Gillian M Mackie
+  - Lisa Scarfe
+  - Lozan Sheriff
+  - Masahiro Ono
+  - Kendle M Maslowski
+  - David Bending
+  publisher: Discovery Immunology
+  date: '2022-11-21'
+  link: https://doi.org/10.1093/discim/kyac009
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1101/2022.07.21.500987
+  title: Temporal profiling of CD4 T-cell activation and differentiation upon SARS-CoV-2
+    spike protein immunisation
+  authors:
+  - "Jos\xE9 Almeida-Santos"
+  - Rita Berkachy
+  - Chanidapa Adele Tye
+  - Jehanne Hassan
+  - Bahire Kalfaoglu
+  - Murray E. Selkirk
+  - Masahiro Ono
+  publisher: bioRxiv
+  date: '2022-07-21'
+  link: https://doi.org/10.1101/2022.07.21.500987
+  type: preprint
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1084/jem.20212391
+  title: Context-dependent effects of IL-2 rewire immunity into distinct cellular
+    circuits
+  authors:
+  - Carly E. Whyte
+  - Kailash Singh
+  - Oliver T. Burton
+  - Meryem Aloulou
+  - Lubna Kouser
+  - Rafael Valente Veiga
+  - Amy Dashwood
+  - Hanneke Okkenhaug
+  - Samira Benadda
+  - Alena Moudra
+  - Orian Bricard
+  - Stephanie Lienart
+  - Pascal Bielefeld
+  - Carlos P. Roca
+  - "Francisco Jos\xE9 Naranjo-Galindo"
+  - "F\xE9lix Lombard-Vadnais"
+  - Steffie Junius
+  - David Bending
+  - Masahiro Ono
+  - Tino Hochepied
+  - Timotheus Y.F. Halim
+  - Susan Schlenner
+  - Sylvie Lesage
+  - James Dooley
+  - Adrian Liston
+  publisher: Journal of Experimental Medicine
+  date: '2022-06-14'
+  link: https://doi.org/10.1084/jem.20212391
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1101/2021.09.01.458291
+  title: "Retrovirus-induced leukemia \u2013 hijack of T-cell activation mechanisms\
+    \ revealed by single-cell analysis"
+  authors:
+  - Benjy Jek Yang Tan
+  - Kenji Sugata
+  - Omnia Reda
+  - Misaki Matsuo
+  - Kyosuke Uchiyama
+  - Paola Miyazato
+  - Vincent Hahaut
+  - Makoto Yamagishi
+  - Kaoru Uchimaru
+  - Yutaka Suzuki
+  - Takamasa Ueno
+  - Hitoshi Suzushima
+  - Hiroo Katsuya
+  - Masahito Tokunaga
+  - Yoshikazu Uchiyama
+  - Hideaki Nakamura
+  - Eisaburo Sueoka
+  - Atae Utsunomiya
+  - Masahiro Ono
+  - Yorifumi Satou
+  publisher: bioRxiv
+  date: '2021-09-01'
+  link: https://doi.org/10.1101/2021.09.01.458291
+  type: preprint
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41590-021-01008-x
+  title: Restoring control over autoimmunity by inducing Foxp3
+  authors:
+  - Masahiro Ono
+  publisher: Nature Immunology
+  date: '2021-08-23'
+  link: https://doi.org/10.1038/s41590-021-01008-x
+  type: commentary
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1242/dev.199754
+  title: The pioneer transcription factors Foxa1 and Foxa2 regulate alternative RNA
+    splicing during thymocyte positive selection
+  authors:
+  - Ching-In Lau
+  - Jasmine Rowell
+  - Diana C. Yanez
+  - Anisha Solanki
+  - Susan Ross
+  - Masahiro Ono
+  - Tessa Crompton
+  publisher: Development
+  date: '2021-07-29'
+  link: https://doi.org/10.1242/dev.199754
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.bbrc.2020.10.079
+  title: T-cell dysregulation in COVID-19
+  authors:
+  - Bahire Kalfaoglu
+  - "Jos\xE9 Almeida-Santos"
+  - Chanidapa Adele Tye
+  - Yorifumi Satou
+  - Masahiro Ono
+  publisher: Biochemical and Biophysical Research Communications
+  date: '2021-01-01'
+  link: https://doi.org/10.1016/j.bbrc.2020.10.079
+  type: review
+  display_date: 2021-01
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.xpro.2020.100284
+  title: Application of dual Nr4a1-GFP Nr4a3-Tocky reporter mice to study T cell receptor
+    signaling by flow cytometry
+  authors:
+  - Emma K. Jennings
+  - David A.J. Lecky
+  - Masahiro Ono
+  - David Bending
+  publisher: STAR Protocols
+  date: '2021-01-21'
+  link: https://doi.org/10.1016/j.xpro.2020.100284
+  type: protocol
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.immuni.2021.09.003
+  title: Brief homogeneous TCR signals instruct common iNKT progenitors whose effector
+    diversification is characterized by subsequent cytokine signaling
+  authors:
+  - Sabrina Bortoluzzi
+  - Nyambayar Dashtsoodol
+  - Thomas Engleitner
+  - Christoph Drees
+  - Sabine Helmrath
+  - Jonas Mir
+  - Albulena Toska
+  - Michael Flossdorf
+  - "Rupert \xD6llinger"
+  - Maria Solovey
+  - "Maria Colom\xE9-Tatch\xE9"
+  - Bahire Kalfaoglu
+  - Masahiro Ono
+  - Thorsten Buch
+  - Tim Ammon
+  - Roland Rad
+  - Marc Schmidt-Supprian
+  publisher: Immunity
+  date: '2021-09-24'
+  link: https://doi.org/10.1016/j.immuni.2021.09.003
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3389/fimmu.2021.754436
+  title: 'Kickstarting Immunity in Cold Tumours: Localised Tumour Therapy Combinations
+    With Immune Checkpoint Blockade'
+  authors:
+  - Elizabeth Appleton
+  - Jehanne Hassan
+  - Charleen Chan Wah Hak
+  - Nanna Sivamanoharan
+  - Anna Wilkins
+  - Adel Samson
+  - Masahiro Ono
+  - Kevin J. Harrington
+  - Alan Melcher
+  - Erik Wennerberg
+  publisher: Frontiers in Immunology
+  date: '2021-10-18'
+  link: https://doi.org/10.3389/fimmu.2021.754436
+  type: review
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1126/scisignal.abe4932
+  title: "NF-\u03BAB activation in cardiac fibroblasts results in the recruitment\
+    \ of inflammatory Ly6C hi monocytes in pressure-overloaded hearts"
+  authors:
+  - Hajime Abe
+  - Yohei Tanada
+  - Shigemiki Omiya
+  - Mihai-Nicolae Podaru
+  - Tomokazu Murakawa
+  - Jumpei Ito
+  - Ajay M. Shah
+  - Simon J. Conway
+  - Masahiro Ono
+  - Kinya Otsu
+  publisher: Science Signaling
+  date: '2021-10-12'
+  link: https://doi.org/10.1126/scisignal.abe4932
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.immuni.2019.12.007
+  title: Regulatory T Cells Restrain Interleukin-2- and Blimp-1-Dependent Acquisition
+    of Cytotoxic Function by CD4+ T Cells
+  authors:
+  - "Anna \u015Aledzi\u0144ska"
+  - Maria Vila de Mucha
+  - Katharina Bergerhoff
+  - Alastair Hotblack
+  - Dafne Franz Demane
+  - Ehsan Ghorani
+  - Ayse U. Akarca
+  - Maria A.V. Marzolini
+  - Isabelle Solomon
+  - Frederick Arce Vargas
+  - Martin Pule
+  - Masahiro Ono
+  - Benedict Seddon
+  - George Kassiotis
+  - Charlotte E. Ariyan
+  - Thomas Korn
+  - Teresa Marafioti
+  - Graham M. Lord
+  - Hans Stauss
+  - Richard G. Jenner
+  - Karl S. Peggs
+  - Sergio A. Quezada
+  publisher: Immunity
+  date: '2020-01-07'
+  link: https://doi.org/10.1016/j.immuni.2019.12.007
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1111/imm.13178
+  title: "Control of regulatory T\u2010cell differentiation and function by T\u2010\
+    cell receptor signalling and Foxp3 transcription factor complexes"
+  authors:
+  - Masahiro Ono
+  publisher: Immunology
+  date: '2020-03-09'
+  link: https://doi.org/10.1111/imm.13178
+  type: review
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.celrep.2020.108328
+  title: Nr4a1 and Nr4a3 Reporter Mice Are Differentially Sensitive to T Cell Receptor
+    Signal Strength and Duration
+  authors:
+  - Emma Jennings
+  - Thomas A.E. Elliot
+  - Natasha Thawait
+  - Shivani Kanabar
+  - Juan Carlos Yam-Puc
+  - Masahiro Ono
+  - Kai-Michael Toellner
+  - David C. Wraith
+  - Graham Anderson
+  - David Bending
+  publisher: Cell Reports
+  date: '2020-11-01'
+  link: https://doi.org/10.1016/j.celrep.2020.108328
+  type: paper
+  display_date: 2020-11
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1158/1538-7445.am2020-3415
+  title: 'Abstract 3415: Mutant BRAF small molecule inhibition enhances oncolytic
+    herpes virus immunotherapy through increased immune cell recruitment and activation
+    in melanoma'
+  authors:
+  - Galabina Bozhanova
+  - Victoria Jennings
+  - Malin Pedersen
+  - Joan Kyula
+  - Emmanuel Patin
+  - Jehanne Hassan
+  - Masahiro Ono
+  - Kevin Harrington
+  - Alan Melcher
+  publisher: Cancer Research
+  date: '2020-08-15'
+  link: https://doi.org/10.1158/1538-7445.am2020-3415
+  type: abstract
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/eji.201847692
+  title: IFITM proteins drive type 2 T helper cell differentiation and exacerbate
+    allergic airway inflammation
+  authors:
+  - "Diana C. Y\xE1nez"
+  - Hemant Sahni
+  - Susan Ross
+  - Anisha Solanki
+  - "Ching\u2010In Lau"
+  - Eleftheria Papaioannou
+  - Alessandro Barbarulo
+  - Rebecca Powell
+  - Ulrike C. Lange
+  - David J. Adams
+  - Martino Barenco
+  - Masahiro Ono
+  - Fulvio D'Acquisto
+  - Anna L. Furmanski
+  - Tessa Crompton
+  publisher: European Journal of Immunology
+  date: '2019-01-01'
+  link: https://doi.org/10.1002/eji.201847692
+  type: paper
+  display_date: 2019-01
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1172/jci125170
+  title: Sonic Hedgehog signaling limits atopic dermatitis via Gli2-driven immune
+    regulation
+  authors:
+  - Eleftheria Papaioannou
+  - "Diana C. Y\xE1nez"
+  - Susan Ross
+  - Ching-In Lau
+  - Anisha Solanki
+  - Mira Manilal Chawda
+  - Alex Virasami
+  - Ismael Ranz
+  - Masahiro Ono
+  - "Ryan F. L. O\u2019Shaughnessy"
+  - Tessa Crompton
+  publisher: Journal of Clinical Investigation
+  date: '2019-07-02'
+  link: https://doi.org/10.1172/jci125170
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3389/fimmu.2019.01629
+  title: "Sonic Hedgehog Is a Determinant of \u03B3\u03B4 T-Cell Differentiation in\
+    \ the Thymus"
+  authors:
+  - Konstantinos Mengrelis
+  - Ching-In Lau
+  - Jasmine Rowell
+  - Anisha Solanki
+  - Sonia Norris
+  - Susan Ross
+  - Masahiro Ono
+  - Susan Outram
+  - Tessa Crompton
+  publisher: Frontiers in Immunology
+  date: '2019-07-19'
+  link: https://doi.org/10.3389/fimmu.2019.01629
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1101/767566
+  title: Distinct regulation of Nr4a receptors by NFAT and ERK signalling during T
+    cell activation
+  authors:
+  - Emma Jennings
+  - Shivani Kanabar
+  - Masahiro Ono
+  - David C. Wraith
+  - David Bending
+  publisher: "bioRxiv\uFF08\u7B2C1\u7248\uFF09"
+  date: '2019-09-23'
+  link: https://www.biorxiv.org/content/10.1101/767566v1
+  type: preprint
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1111/cei.13194
+  title: 'From stability to dynamics: understanding molecular mechanisms of regulatory
+    T cells throughFoxp3transcriptional dynamics'
+  authors:
+  - D Bending
+  - M Ono
+  publisher: Clinical and Experimental Immunology
+  date: '2018-09-17'
+  link: https://doi.org/10.1111/cei.13194
+  type: review
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3389/fimmu.2018.01444
+  title: Elucidating T Cell Activation-Dependent Mechanisms for Bifurcation of Regulatory
+    and Effector T Cell Differentiation by Multidimensional and Single-Cell Analysis
+  authors:
+  - Alla Bradley
+  - Tetsuo Hashimoto
+  - Masahiro Ono
+  publisher: Frontiers in Immunology
+  date: '2018-07-10'
+  link: https://doi.org/10.3389/fimmu.2018.01444
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4049/jimmunol.198.supp.80.3
+  title: Revealing the mechanism of regulatory T-cell generation in vivo by novel
+    Fluorescent Timer reporter
+  authors:
+  - Masahiro Ono
+  - David Bending
+  - Paz Prieto Martin
+  publisher: The Journal of Immunology
+  date: '2017-05-01'
+  link: https://doi.org/10.4049/jimmunol.198.supp.80.3
+  type: abstract
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1172/jci.insight.90723
+  title: The impact of environmental enrichment on the murine inflammatory immune
+    response
+  authors:
+  - Samuel Brod
+  - Thomas Gobbetti
+  - Beatrice Gittens
+  - Masahiro Ono
+  - Mauro Perretti
+  - "Fulvio D\u2019Acquisto"
+  publisher: JCI Insight
+  date: '2017-04-06'
+  link: https://doi.org/10.1172/jci.insight.90723
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/ni.3852
+  title: FoxP3 partners up
+  authors:
+  - David Bending
+  - Masahiro Ono
+  publisher: Nature Immunology
+  date: '2017-10-18'
+  link: https://doi.org/10.1038/ni.3852
+  type: commentary
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jaci.2017.03.015
+  title: Interplay between the skin barrier and immune cells in patients with atopic
+    dermatitis unraveled by means of mathematical modeling
+  authors:
+  - David Bending
+  - Masahiro Ono
+  publisher: Journal of Allergy and Clinical Immunology
+  date: '2017-04-07'
+  link: https://doi.org/10.1016/j.jaci.2017.03.015
+  type: commentary
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jdermsci.2015.10.017
+  title: Water resistance profile as a marker of skin barrier damage in atopic dermatitis
+    patients
+  authors:
+  - Mark D.A. van Logtestijn
+  - Peter J. Caspers
+  - Sanja Kezic
+  - Douglas R. Hoffman
+  - David W. Koenig
+  - Masahiro Ono
+  - Georgios N. Stamatas
+  - Reiko J. Tanaka
+  publisher: Journal of Dermatological Science
+  date: '2016-02-01'
+  link: https://doi.org/10.1016/j.jdermsci.2015.10.017
+  type: letter
+  display_date: 2016-02
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jaut.2015.12.004
+  title: Sonic Hedgehog regulates thymic epithelial cell differentiation
+  authors:
+  - "Jos\xE9 Ignacio Salda\xF1a"
+  - Anisha Solanki
+  - Ching-In Lau
+  - Hemant Sahni
+  - Susan Ross
+  - Anna L. Furmanski
+  - Masahiro Ono
+  - "Georg Holl\xE4nder"
+  - Tessa Crompton
+  publisher: Journal of Autoimmunity
+  date: '2016-01-06'
+  link: https://doi.org/10.1016/j.jaut.2015.12.004
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3389/fimmu.2016.00381
+  title: Impact of Enriched Environment on Murine T Cell Differentiation and Gene
+    Expression Profile
+  authors:
+  - Lorenza Rattazzi
+  - Giuseppa Piras
+  - Samuel Brod
+  - Koval Smith
+  - Masahiro Ono
+  - "Fulvio D\u2019Acquisto"
+  publisher: Frontiers in Immunology
+  date: '2016-09-30'
+  link: https://doi.org/10.3389/fimmu.2016.00381
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/icb.2015.65
+  title: "Controversies concerning thymus\u2010derived regulatory T cells: fundamental\
+    \ issues and a new perspective"
+  authors:
+  - Masahiro Ono
+  - Reiko J Tanaka
+  publisher: Immunology & Cell Biology
+  date: '2016-01-01'
+  link: https://doi.org/10.1038/icb.2015.65
+  type: theory
+  display_date: 2016-01
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4049/jimmunol.1402695
+  title: Regulatory T Cells in Melanoma Revisited by a Computational Clustering of
+    FOXP3+ T Cell Subpopulations
+  authors:
+  - Hiroko Fujii
+  - Julie Josse
+  - Miki Tanioka
+  - Yoshiki Miyachi
+  - "Fran\xE7ois Husson"
+  - Masahiro Ono
+  publisher: The Journal of Immunology
+  date: '2016-03-15'
+  link: https://doi.org/10.4049/jimmunol.1402695
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/icb.2014.107
+  title: "A Zap70\u2010dependent feedback circuit is essential for efficient selection\
+    \ of CD4 lineage thymocytes"
+  authors:
+  - Charles Sinclair
+  - Masahiro Ono
+  - Benedict Seddon
+  publisher: Immunology & Cell Biology
+  date: '2015-01-20'
+  link: https://doi.org/10.1038/icb.2014.107
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.18632/oncotarget.5796
+  title: A genome wide transcriptional model of the complex response to pre-TCR signalling
+    during thymocyte differentiation
+  authors:
+  - Hemant Sahni
+  - Susan Ross
+  - Alessandro Barbarulo
+  - Anisha Solanki
+  - Ching-In Lau
+  - Anna Furmanski
+  - "Jos\xE9 Ignacio Salda\xF1a"
+  - Masahiro Ono
+  - Mike Hubank
+  - Martino Barenco
+  - Tessa Crompton
+  publisher: Oncotarget
+  date: '2015-09-22'
+  link: https://doi.org/10.18632/oncotarget.5796
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1172/jci76238
+  title: Follicular helper T cell signature in type 1 diabetes
+  authors:
+  - Rupert Kenefeck
+  - Chun Jing Wang
+  - Tauseef Kapadi
+  - Lukasz Wardzinski
+  - Kesley Attridge
+  - Louise E. Clough
+  - Frank Heuts
+  - Alexandros Kogimtzis
+  - Sapna Patel
+  - Miranda Rosenthal
+  - Masahiro Ono
+  - David M. Sansom
+  - Parth Narendran
+  - Lucy S.K. Walker
+  publisher: Journal of Clinical Investigation
+  date: '2015-01-02'
+  link: https://doi.org/10.1172/jci76238
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/jid.2013.374
+  title: 'Identifying a Hyperkeratosis Signature in Autosomal Recessive Congenital
+    Ichthyosis: Mdm2 Inhibition Prevents Hyperkeratosis in a Rat ARCI Model'
+  authors:
+  - Gehad Youssef
+  - Masahiro Ono
+  - Stuart J. Brown
+  - Veronica A. Kinsler
+  - Neil J. Sebire
+  - John I. Harper
+  - Ryan F.L. O'Shaughnessy
+  publisher: Journal of Investigative Dermatology
+  date: '2014-03-01'
+  link: https://doi.org/10.1038/jid.2013.374
+  type: letter
+  display_date: 2014-03
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1186/1471-2164-15-1028
+  title: Visualisation of the T cell differentiation programme by Canonical Correspondence
+    Analysis of transcriptomes
+  authors:
+  - Masahiro Ono
+  - Reiko J Tanaka
+  - Manabu Kano
+  publisher: BMC Genomics
+  date: '2014-11-27'
+  link: https://doi.org/10.1186/1471-2164-15-1028
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/ijc.28581
+  title: "CD8+ tumor\u2010infiltrating lymphocytes at primary sites as a possible\
+    \ prognostic factor of cutaneous angiosarcoma"
+  authors:
+  - Hiroko Fujii
+  - Akiko Arakawa
+  - Daisuke Utsumi
+  - Shinji Sumiyoshi
+  - Yosuke Yamamoto
+  - Akihiko Kitoh
+  - Masahiro Ono
+  - Yumi Matsumura
+  - Mayumi Kato
+  - Keisuke Konishi
+  - Takeo Shiga
+  - Shigetoshi Sano
+  - Shimon Sakaguchi
+  - Aya Miyagawa-Hayashino
+  - Kenzo Takahashi
+  - Hiroshi Uezato
+  - Yoshiki Miyachi
+  - Miki Tanioka
+  publisher: International Journal of Cancer
+  date: '2014-05-15'
+  link: https://doi.org/10.1002/ijc.28581
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.ydbio.2013.04.034
+  title: Rab3Gap1 mediates exocytosis of Claudin-1 and tight junction formation during
+    epidermal barrier acquisition
+  authors:
+  - G. Youssef
+  - L. Gerner
+  - A.S. Naeem
+  - O. Ralph
+  - M. Ono
+  - "C.A. O\u2019Neill"
+  - "R.F.L. O\u2019Shaughnessy"
+  publisher: Developmental Biology
+  date: '2013-05-16'
+  link: https://doi.org/10.1016/j.ydbio.2013.04.034
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/jid.2013.69
+  title: Skin Disease Modeling from a Mathematical Perspective
+  authors:
+  - Reiko J. Tanaka
+  - Masahiro Ono
+  publisher: Journal of Investigative Dermatology
+  date: '2013-03-21'
+  link: https://doi.org/10.1038/jid.2013.69
+  type: commentary
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/tp.2013.54
+  title: CD4+ but not CD8+ T cells revert the impaired emotional behavior of immunocompromised
+    RAG-1-deficient mice
+  authors:
+  - L Rattazzi
+  - G Piras
+  - M Ono
+  - R Deacon
+  - C M Pariante
+  - F D'Acquisto
+  publisher: Translational Psychiatry
+  date: '2013-07-09'
+  link: https://doi.org/10.1038/tp.2013.54
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.pone.0053544
+  title: 'Visualising the Cross-Level Relationships between Pathological and Physiological
+    Processes and Gene Expression: Analyses of Haematological Diseases'
+  authors:
+  - Masahiro Ono
+  - Reiko J. Tanaka
+  - Manabu Kano
+  - Toshio Sugiman
+  publisher: PLoS ONE
+  date: '2013-01-02'
+  link: https://doi.org/10.1371/journal.pone.0053544
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4049/jimmunol.1202541
+  title: Tissue-Derived Hedgehog Proteins Modulate Th Differentiation and Disease
+  authors:
+  - Anna L Furmanski
+  - Jose Ignacio Saldana
+  - Masahiro Ono
+  - Hemant Sahni
+  - Nikolaos Paschalidis
+  - "Fulvio D\u2019Acquisto"
+  - Tessa Crompton
+  publisher: The Journal of Immunology
+  date: '2013-03-15'
+  link: https://doi.org/10.4049/jimmunol.1202541
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1098/rsfs.2012.0090
+  title: 'Risk factor-dependent dynamics of atopic dermatitis: modelling multi-scale
+    regulation of epithelium homeostasis'
+  authors:
+  - "Elisa Dom\xEDnguez-H\xFCttinger"
+  - Masahiro Ono
+  - Mauricio Barahona
+  - Reiko J. Tanaka
+  publisher: Interface Focus
+  date: '2013-04-06'
+  link: https://doi.org/10.1098/rsfs.2012.0090
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/eji.201141702
+  title: "Differential effects of inhibition of bone morphogenic protein (BMP) signalling\
+    \ on T\u2010cell activation and differentiation"
+  authors:
+  - Yumiko Yoshioka
+  - Masahiro Ono
+  - Motonao Osaki
+  - Ikuo Konishi
+  - Shimon Sakaguchi
+  publisher: European Journal of Immunology
+  date: '2011-12-20'
+  link: https://doi.org/10.1002/eji.201141702
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.pone.0019895
+  title: 'Skin Barrier Homeostasis in Atopic Dermatitis: Feedback Regulation of Kallikrein
+    Activity'
+  authors:
+  - Reiko J. Tanaka
+  - Masahiro Ono
+  - Heather A. Harrington
+  publisher: PLoS ONE
+  date: '2011-05-25'
+  link: https://doi.org/10.1371/journal.pone.0019895
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.ppat.1001274
+  title: HTLV-1 bZIP Factor Induces T-Cell Lymphoma and Systemic Inflammation In Vivo
+  authors:
+  - Yorifumi Satou
+  - Jun-ichirou Yasunaga
+  - Tiejun Zhao
+  - Mika Yoshida
+  - Paola Miyazato
+  - Ken Takai
+  - Kei Shimizu
+  - Koichi Ohshima
+  - Patrick L. Green
+  - Naganari Ohkura
+  - Tomoyuki Yamaguchi
+  - Masahiro Ono
+  - Shimon Sakaguchi
+  - Masao Matsuoka
+  publisher: PLoS Pathogens
+  date: '2011-02-10'
+  link: https://doi.org/10.1371/journal.ppat.1001274
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1111/j.1365-2133.2010.10199.x
+  title: Perturbations of both nonregulatory and regulatory FOXP3+ T cells in patients
+    with malignant melanoma
+  authors:
+  - H. Fujii
+  - A. Arakawa
+  - A. Kitoh
+  - M. Miyara
+  - M. Kato
+  - S. Kore-eda
+  - S. Sakaguchi
+  - Y. Miyachi
+  - M. Tanioka
+  - M. Ono
+  publisher: British Journal of Dermatology
+  date: '2011-04-05'
+  link: https://doi.org/10.1111/j.1365-2133.2010.10199.x
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.immuni.2009.03.019
+  title: Functional Delineation and Differentiation Dynamics of Human CD4+ T Cells
+    Expressing the FoxP3 Transcription Factor
+  authors:
+  - Makoto Miyara
+  - Yumiko Yoshioka
+  - Akihiko Kitoh
+  - Tomoko Shima
+  - Kajsa Wing
+  - Akira Niwa
+  - Christophe Parizot
+  - "C\xE9cile Taflin"
+  - Toshio Heike
+  - Dominique Valeyre
+  - Alexis Mathian
+  - Tatsutoshi Nakahata
+  - Tomoyuki Yamaguchi
+  - Takashi Nomura
+  - Masahiro Ono
+  - Zahir Amoura
+  - Guy Gorochov
+  - Shimon Sakaguchi
+  publisher: Immunity
+  date: '2009-05-21'
+  link: https://doi.org/10.1016/j.immuni.2009.03.019
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.immuni.2009.09.003
+  title: "Indispensable Role of the Runx1-Cbf\u03B2 Transcription Complex for In Vivo-Suppressive\
+    \ Function of FoxP3+ Regulatory T Cells"
+  authors:
+  - Akihiko Kitoh
+  - Masahiro Ono
+  - Yoshinori Naoe
+  - Naganari Ohkura
+  - Tomoyuki Yamaguchi
+  - Hiroko Yaguchi
+  - Issay Kitabayashi
+  - Toshihiko Tsukada
+  - Takashi Nomura
+  - Yoshiki Miyachi
+  - Ichiro Taniuchi
+  - Shimon Sakaguchi
+  publisher: Immunity
+  date: '2009-10-01'
+  link: https://doi.org/10.1016/j.immuni.2009.09.003
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.cell.2008.05.009
+  title: Regulatory T Cells and Immune Tolerance
+  authors:
+  - Shimon Sakaguchi
+  - Tomoyuki Yamaguchi
+  - Takashi Nomura
+  - Masahiro Ono
+  publisher: Cell
+  date: '2008-05-01'
+  link: https://doi.org/10.1016/j.cell.2008.05.009
+  type: review
+  display_date: 2008-05
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/nature05673
+  title: Foxp3 controls regulatory T-cell function by interacting with AML1/Runx1
+  authors:
+  - Masahiro Ono
+  - Hiroko Yaguchi
+  - Naganari Ohkura
+  - Issay Kitabayashi
+  - Yuko Nagamura
+  - Takashi Nomura
+  - Yoshiki Miyachi
+  - Toshihiko Tsukada
+  - Shimon Sakaguchi
+  publisher: Nature
+  date: '2007-03-21'
+  link: https://doi.org/10.1038/nature05673
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1111/j.0105-2896.2006.00427.x
+  title: "Foxp3+ CD25+ CD4+ natural regulatory T cells in dominant self\u2010tolerance\
+    \ and autoimmune disease"
+  authors:
+  - Shimon Sakaguchi
+  - Masahiro Ono
+  - Ruka Setoguchi
+  - Haruhiko Yagi
+  - Shohei Hori
+  - Zoltan Fehervari
+  - Jun Shimizu
+  - Takeshi Takahashi
+  - Takashi Nomura
+  publisher: Immunological Reviews
+  date: '2006-07-21'
+  link: https://doi.org/10.1111/j.0105-2896.2006.00427.x
+  type: review
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4049/jimmunol.176.8.4748
+  title: "Control of Autoimmune Myocarditis and Multiorgan Inflammation by Glucocorticoid-Induced\
+    \ TNF Receptor Family-Related Proteinhigh, Foxp3-Expressing CD25+ and CD25\u2212\
+    \ Regulatory T Cells"
+  authors:
+  - Masahiro Ono
+  - Jun Shimizu
+  - Yoshiki Miyachi
+  - Shimon Sakaguchi
+  publisher: The Journal of Immunology
+  date: '2006-04-15'
+  link: https://doi.org/10.4049/jimmunol.176.8.4748
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1111/j.0007-0963.2004.05874.x
+  title: 'Cutaneous alternariosis in an immunocompetent patient: analysis of the internal
+    transcribed spacer region of rDNA and Brm2 of isolated Alternaria alternata'
+  authors:
+  - M. Ono
+  - C. Nishigori
+  - C. Tanaka
+  - S. Tanaka
+  - M. Tsuda
+  - Y. Miyachi
+  publisher: British Journal of Dermatology
+  date: '2004-04-01'
+  link: https://doi.org/10.1111/j.0007-0963.2004.05874.x
+  type: case-report
+  display_date: 2004-04
+  plugin: sources.py
+  file: sources.yaml

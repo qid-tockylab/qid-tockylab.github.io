@@ -60,3 +60,270 @@
 - id: doi:10.1038/s41467-025-61279-y
   type: paper
   link: https://doi.org/10.1038/s41467-025-61279-y
+
+# Additional works listed in the MonoTockyLab bibliography.
+- id: doi:10.64898/2026.03.10.710795
+  type: preprint
+  link: https://doi.org/10.64898/2026.03.10.710795
+  publisher: bioRxiv
+- id: doi:10.1038/s41590-025-02292-7
+  type: paper
+  link: https://doi.org/10.1038/s41590-025-02292-7
+- id: doi:10.1158/2767-9764.crc-25-0604
+  type: paper
+  link: https://doi.org/10.1158/2767-9764.crc-25-0604
+  date: '2025-11-27'
+- id: doi:10.1038/s41564-025-02006-7
+  type: paper
+  link: https://doi.org/10.1038/s41564-025-02006-7
+- id: doi:10.48550/arXiv.2411.09386
+  type: preprint
+  link: https://doi.org/10.48550/arXiv.2411.09386
+  publisher: arXiv
+  date: '2024-11-14'
+- id: doi:10.48550/arXiv.2411.04111
+  type: preprint
+  link: https://doi.org/10.48550/arXiv.2411.04111
+  publisher: arXiv
+  date: '2024-11-06'
+- id: doi:10.48550/arXiv.2411.00129
+  type: preprint
+  link: https://doi.org/10.48550/arXiv.2411.00129
+  publisher: arXiv
+  date: '2024-10-31'
+- id: doi:10.1038/s42003-024-06025-8
+  type: paper
+  link: https://doi.org/10.1038/s42003-024-06025-8
+- id: doi:10.1007/978-1-0716-2647-4_17
+  type: chapter
+  link: https://doi.org/10.1007/978-1-0716-2647-4_17
+  publisher: 'Regulatory T-Cells: Methods and Protocols (Methods in Molecular Biology, vol. 2559)'
+  date: '2023-01-01'
+  display_date: '2023'
+- id: doi:10.1007/978-1-0716-2647-4
+  type: book
+  link: https://doi.org/10.1007/978-1-0716-2647-4
+  publisher: Methods in Molecular Biology, vol. 2559 (Humana)
+  title: 'Regulatory T-Cells: Methods and Protocols'
+  authors:
+  - Masahiro Ono
+  date: '2023-01-01'
+  display_date: '2023'
+- id: doi:10.3389/fimmu.2022.991928
+  type: review
+  link: https://doi.org/10.3389/fimmu.2022.991928
+- id: doi:10.1101/2022.07.19.500582
+  type: preprint
+  link: https://doi.org/10.1101/2022.07.19.500582
+  publisher: bioRxiv
+- id: doi:10.1093/discim/kyac009
+  type: paper
+  link: https://doi.org/10.1093/discim/kyac009
+  date: '2022-11-21'
+- id: doi:10.1101/2022.07.21.500987
+  type: preprint
+  link: https://doi.org/10.1101/2022.07.21.500987
+  publisher: bioRxiv
+- id: doi:10.1084/jem.20212391
+  type: paper
+  link: https://doi.org/10.1084/jem.20212391
+- id: doi:10.1101/2021.09.01.458291
+  type: preprint
+  link: https://doi.org/10.1101/2021.09.01.458291
+  publisher: bioRxiv
+- id: doi:10.1038/s41590-021-01008-x
+  type: commentary
+  link: https://doi.org/10.1038/s41590-021-01008-x
+- id: doi:10.1242/dev.199754
+  type: paper
+  link: https://doi.org/10.1242/dev.199754
+- id: doi:10.1016/j.bbrc.2020.10.079
+  type: review
+  link: https://doi.org/10.1016/j.bbrc.2020.10.079
+  date: '2021-01-01'
+  display_date: 2021-01
+- id: doi:10.1016/j.xpro.2020.100284
+  type: protocol
+  link: https://doi.org/10.1016/j.xpro.2020.100284
+  title: Application of dual Nr4a1-GFP Nr4a3-Tocky reporter mice to study T cell receptor signaling by
+    flow cytometry
+  date: '2021-01-21'
+- id: doi:10.1016/j.immuni.2021.09.003
+  type: paper
+  link: https://doi.org/10.1016/j.immuni.2021.09.003
+  date: '2021-09-24'
+- id: doi:10.3389/fimmu.2021.754436
+  type: review
+  link: https://doi.org/10.3389/fimmu.2021.754436
+- id: doi:10.1126/scisignal.abe4932
+  type: paper
+  link: https://doi.org/10.1126/scisignal.abe4932
+  title: NF-κB activation in cardiac fibroblasts results in the recruitment of inflammatory Ly6C hi monocytes
+    in pressure-overloaded hearts
+- id: doi:10.1016/j.immuni.2019.12.007
+  type: paper
+  link: https://doi.org/10.1016/j.immuni.2019.12.007
+  date: '2020-01-07'
+- id: doi:10.1111/imm.13178
+  type: review
+  link: https://doi.org/10.1111/imm.13178
+- id: doi:10.1016/j.celrep.2020.108328
+  type: paper
+  link: https://doi.org/10.1016/j.celrep.2020.108328
+  date: '2020-11-01'
+  display_date: 2020-11
+- id: doi:10.1158/1538-7445.am2020-3415
+  type: abstract
+  link: https://doi.org/10.1158/1538-7445.am2020-3415
+- id: doi:10.1002/eji.201847692
+  type: paper
+  link: https://doi.org/10.1002/eji.201847692
+  date: '2019-01-01'
+  display_date: 2019-01
+- id: doi:10.1172/jci125170
+  type: paper
+  link: https://doi.org/10.1172/jci125170
+- id: doi:10.3389/fimmu.2019.01629
+  type: paper
+  link: https://doi.org/10.3389/fimmu.2019.01629
+- id: doi:10.1101/767566
+  type: preprint
+  link: https://www.biorxiv.org/content/10.1101/767566v1
+  publisher: bioRxiv（第1版）
+  title: Distinct regulation of Nr4a receptors by NFAT and ERK signalling during T cell activation
+  authors:
+  - Emma Jennings
+  - Shivani Kanabar
+  - Masahiro Ono
+  - David C. Wraith
+  - David Bending
+- id: doi:10.1111/cei.13194
+  type: review
+  link: https://doi.org/10.1111/cei.13194
+  title: 'From stability to dynamics: understanding molecular mechanisms of regulatory T cells throughFoxp3transcriptional
+    dynamics'
+- id: doi:10.3389/fimmu.2018.01444
+  type: paper
+  link: https://doi.org/10.3389/fimmu.2018.01444
+- id: doi:10.4049/jimmunol.198.supp.80.3
+  type: abstract
+  link: https://doi.org/10.4049/jimmunol.198.supp.80.3
+- id: doi:10.1172/jci.insight.90723
+  type: paper
+  link: https://doi.org/10.1172/jci.insight.90723
+- id: doi:10.1038/ni.3852
+  type: commentary
+  link: https://doi.org/10.1038/ni.3852
+- id: doi:10.1016/j.jaci.2017.03.015
+  type: commentary
+  link: https://doi.org/10.1016/j.jaci.2017.03.015
+  date: '2017-04-07'
+- id: doi:10.1016/j.jdermsci.2015.10.017
+  type: letter
+  link: https://doi.org/10.1016/j.jdermsci.2015.10.017
+  date: '2016-02-01'
+  display_date: 2016-02
+- id: doi:10.1016/j.jaut.2015.12.004
+  type: paper
+  link: https://doi.org/10.1016/j.jaut.2015.12.004
+  date: '2016-01-06'
+- id: doi:10.3389/fimmu.2016.00381
+  type: paper
+  link: https://doi.org/10.3389/fimmu.2016.00381
+- id: doi:10.1038/icb.2015.65
+  type: theory
+  link: https://doi.org/10.1038/icb.2015.65
+  publisher: Immunology & Cell Biology
+  date: '2016-01-01'
+  display_date: 2016-01
+- id: doi:10.4049/jimmunol.1402695
+  type: paper
+  link: https://doi.org/10.4049/jimmunol.1402695
+  date: '2016-03-15'
+- id: doi:10.1038/icb.2014.107
+  type: paper
+  link: https://doi.org/10.1038/icb.2014.107
+  publisher: Immunology & Cell Biology
+- id: doi:10.18632/oncotarget.5796
+  type: paper
+  link: https://doi.org/10.18632/oncotarget.5796
+- id: doi:10.1172/jci76238
+  type: paper
+  link: https://doi.org/10.1172/jci76238
+  date: '2015-01-02'
+- id: doi:10.1038/jid.2013.374
+  type: letter
+  link: https://doi.org/10.1038/jid.2013.374
+  date: '2014-03-01'
+  display_date: 2014-03
+- id: doi:10.1186/1471-2164-15-1028
+  type: paper
+  link: https://doi.org/10.1186/1471-2164-15-1028
+  date: '2014-11-27'
+- id: doi:10.1002/ijc.28581
+  type: paper
+  link: https://doi.org/10.1002/ijc.28581
+  title: CD8+ tumor‐infiltrating lymphocytes at primary sites as a possible prognostic factor of cutaneous
+    angiosarcoma
+  date: '2014-05-15'
+- id: doi:10.1016/j.ydbio.2013.04.034
+  type: paper
+  link: https://doi.org/10.1016/j.ydbio.2013.04.034
+  date: '2013-05-16'
+- id: doi:10.1038/jid.2013.69
+  type: commentary
+  link: https://doi.org/10.1038/jid.2013.69
+  date: '2013-03-21'
+- id: doi:10.1038/tp.2013.54
+  type: paper
+  link: https://doi.org/10.1038/tp.2013.54
+- id: doi:10.1371/journal.pone.0053544
+  type: paper
+  link: https://doi.org/10.1371/journal.pone.0053544
+- id: doi:10.4049/jimmunol.1202541
+  type: paper
+  link: https://doi.org/10.4049/jimmunol.1202541
+  date: '2013-03-15'
+- id: doi:10.1098/rsfs.2012.0090
+  type: paper
+  link: https://doi.org/10.1098/rsfs.2012.0090
+- id: doi:10.1002/eji.201141702
+  type: paper
+  link: https://doi.org/10.1002/eji.201141702
+- id: doi:10.1371/journal.pone.0019895
+  type: paper
+  link: https://doi.org/10.1371/journal.pone.0019895
+- id: doi:10.1371/journal.ppat.1001274
+  type: paper
+  link: https://doi.org/10.1371/journal.ppat.1001274
+- id: doi:10.1111/j.1365-2133.2010.10199.x
+  type: paper
+  link: https://doi.org/10.1111/j.1365-2133.2010.10199.x
+- id: doi:10.1016/j.immuni.2009.03.019
+  type: paper
+  link: https://doi.org/10.1016/j.immuni.2009.03.019
+  date: '2009-05-21'
+- id: doi:10.1016/j.immuni.2009.09.003
+  type: paper
+  link: https://doi.org/10.1016/j.immuni.2009.09.003
+- id: doi:10.1016/j.cell.2008.05.009
+  type: review
+  link: https://doi.org/10.1016/j.cell.2008.05.009
+  date: '2008-05-01'
+  display_date: 2008-05
+- id: doi:10.1038/nature05673
+  type: paper
+  link: https://doi.org/10.1038/nature05673
+- id: doi:10.1111/j.0105-2896.2006.00427.x
+  type: review
+  link: https://doi.org/10.1111/j.0105-2896.2006.00427.x
+  title: Foxp3+ CD25+ CD4+ natural regulatory T cells in dominant self‐tolerance and autoimmune disease
+- id: doi:10.4049/jimmunol.176.8.4748
+  type: paper
+  link: https://doi.org/10.4049/jimmunol.176.8.4748
+  date: '2006-04-15'
+- id: doi:10.1111/j.0007-0963.2004.05874.x
+  type: case-report
+  link: https://doi.org/10.1111/j.0007-0963.2004.05874.x
+  date: '2004-04-01'
+  display_date: 2004-04
