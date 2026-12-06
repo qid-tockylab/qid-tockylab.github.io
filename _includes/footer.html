@@ -1,10 +1,10 @@
 <footer class="division-footer">
   <div>
-    <a class="footer-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <span>熊本大学 ヒトレトロウイルス学共同研究センター<br>定量免疫動態学分野</span>
+    <a class="footer-title" href="{{ ui.home | relative_url }}">{{ site.title }}</a>
+    <span>{{ ui.institution }}<br>{{ ui.division }}</span>
   </div>
   <div>
-    <a href="{{ '/content-notice/' | relative_url }}">著作権・利用条件</a>
+    <a href="{{ ui.notice_url | relative_url }}">{{ ui.notice }}</a>
     <a lang="en" href="https://github.com/{{ site.links.github }}">GitHub</a>
   </div>
 </footer>

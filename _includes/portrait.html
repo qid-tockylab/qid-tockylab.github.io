@@ -1,6 +1,13 @@
-<a class="member-card" href="{{ include.url | relative_url }}">
+{% assign profile_url = include.url %}
+{% assign details = include.entry %}
+{% if page.lang == 'en' and include.entry.translation_key %}
+  {% assign translated = site.pages | where: 'lang', 'en' | where: 'translation_key', include.entry.translation_key | first %}
+  {% assign profile_url = translated.url | default: include.url %}
+  {% assign details = include.entry.en %}
+{% endif %}
+<a class="member-card" href="{{ profile_url | relative_url }}">
   {% if include.image %}<img src="{{ include.image | relative_url }}" alt="" loading="lazy">{% endif %}
-  <span class="member-title">{{ include.name }}</span>
-  <span>{{ include.description }}</span>
-  <span class="affiliation">{{ include.affiliation }}</span>
+  <span class="member-title">{{ include.name | escape }}</span>
+  <span>{{ details.description | default: include.description | escape }}</span>
+  <span class="affiliation">{{ details.affiliation | default: include.affiliation | escape }}</span>
 </a>

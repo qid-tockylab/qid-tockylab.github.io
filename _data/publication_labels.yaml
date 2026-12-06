@@ -1,0 +1,17 @@
+ja:
+  label: 文献を検索
+  placeholder: タイトル、著者、雑誌名、資料の種類、DOI
+  clear: クリア
+  count: "{total}件中{found}件"
+  empty: "{total}件中、検索条件に一致する文献はありません。"
+  editor: "（編）"
+en:
+  label: Search publications
+  placeholder: Title, author, journal, publication type or DOI
+  clear: Clear
+  count: "Showing {found} of {total} publications."
+  empty: "No matches among {total} publications."
+  editor: " (editor)"
+  editors: " (editors)"
+  publishers:
+    "bioRxiv（第1版）": "bioRxiv (version 1)"

@@ -1,4 +1,6 @@
 ---
+lang: ja
+translation_key: publications
 title: 研究業績
 nav:
   order: 3

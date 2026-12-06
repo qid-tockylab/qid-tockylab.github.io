@@ -1,16 +1,40 @@
 {% assign project = include.entry %}
+{% if page.lang == "en" %}
+  {% assign task = project.task_en %}
+  {% assign description = project.description_en %}
+  {% assign image_alt = "GatingTree turtle" %}
+  {% assign guide_label = "Documentation" %}
+  {% assign repo_with_guide = "GitHub and documentation" %}
+  {% assign python_repo = "GitHub (Python)" %}
+  {% assign r_repo = "GitHub (R)" %}
+  {% assign paper_label = "Paper" %}
+  {% if project.slug == "canonicaltockyseq" %}{% assign paper_label = "Preprint" %}{% endif %}
+{% else %}
+  {% assign task = project.task %}
+  {% assign description = project.description %}
+  {% assign image_alt = "GatingTreeのカメ" %}
+  {% assign guide_label = "使い方・ドキュメント" %}
+  {% assign repo_with_guide = "GitHub・使い方" %}
+  {% assign python_repo = "GitHub（Python）" %}
+  {% assign r_repo = "GitHub（R）" %}
+  {% assign paper_label = "論文" %}
+{% endif %}
 <article class="tool" id="{{ project.slug }}">
-  {% if project.image %}<img class="tool-logo" src="{{ project.image | relative_url }}" alt="GatingTreeのカメ" loading="lazy">{% endif %}
+  {% if project.image %}<img class="tool-logo" src="{{ project.image | relative_url }}" alt="{{ image_alt }}" loading="lazy">{% endif %}
   <h3 lang="en">{{ project.title }}</h3>
-  <p class="tool-task">{{ project.task }}</p>
-  {{ project.description | markdownify }}
+  <p class="tool-task">{{ task }}</p>
+  {{ description | markdownify }}
   <div class="resource-links">
-    {% if project.guide and project.guide != project.repository %}<a href="{{ project.guide }}">使い方・ドキュメント</a>{% endif %}
-    {% if project.repository %}<a href="{{ project.repository }}">{% if project.guide == project.repository %}GitHub・使い方{% elsif project.repository_r %}GitHub（Python）{% else %}GitHub{% endif %}</a>{% endif %}
-    {% if project.repository_r %}<a href="{{ project.repository_r }}">GitHub（R）</a>{% endif %}
-    {% if project.paper %}<a href="{{ project.paper }}">論文</a>{% endif %}
+    {% if project.guide and project.guide != project.repository %}<a href="{{ project.guide }}">{{ guide_label }}</a>{% endif %}
+    {% if project.repository %}<a href="{{ project.repository }}">{% if project.guide == project.repository %}{{ repo_with_guide }}{% elsif project.repository_r %}{{ python_repo }}{% else %}GitHub{% endif %}</a>{% endif %}
+    {% if project.repository_r %}<a href="{{ project.repository_r }}">{{ r_repo }}</a>{% endif %}
+    {% if project.paper %}<a href="{{ project.paper }}">{{ paper_label }}</a>{% endif %}
   </div>
   {% if project.slug == 'tockyconvnet' %}
-    {% include figure.html image='/images/TockyML_intro.jpg' alt='Foxp3-TockyマウスとCNS2欠損マウスの蛍光分布を画像に変換し、畳み込みニューラルネットワークとGrad-CAMで両群の違いを可視化する流れ。' caption='タイマー蛍光データを用いた機械学習の例。[Irieら、Nature Communications、2025年](https://doi.org/10.1038/s41467-025-61279-y)の図を改変。' %}
+    {% if page.lang == "en" %}
+      {% include figure.html image='/images/TockyML_intro.jpg' alt='Diagram showing how Timer fluorescence distributions from Foxp3-Tocky mice with and without CNS2 are converted to images and compared using a convolutional neural network and Grad-CAM.' caption='Machine learning applied to Timer fluorescence data. Adapted from [Irie et al., Nature Communications (2025)](https://doi.org/10.1038/s41467-025-61279-y).' %}
+    {% else %}
+      {% include figure.html image='/images/TockyML_intro.jpg' alt='Foxp3-TockyマウスとCNS2欠損マウスの蛍光分布を画像に変換し、畳み込みニューラルネットワークとGrad-CAMで両群の違いを可視化する流れ。' caption='タイマー蛍光データを用いた機械学習の例。[Irieら、Nature Communications、2025年](https://doi.org/10.1038/s41467-025-61279-y)の図を改変。' %}
+    {% endif %}
   {% endif %}
 </article>

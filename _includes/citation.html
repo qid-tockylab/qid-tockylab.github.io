@@ -1,8 +1,18 @@
 {% assign citation = include.entry %}
+{% assign language = page.lang | default: site.lang %}
+{% assign labels = site.data.publication_labels[language] %}
+{% assign type = site.data.types[citation.type] %}
+{% assign type_key = "text_" | append: language %}
+{% assign publication_type = type[type_key] | default: type.text %}
+{% assign publisher = labels.publishers[citation.publisher] | default: citation.publisher %}
 {% assign publication_date = citation.display_date | default: citation.date %}
+{% if citation.type == "book" %}
+  {% assign editor_label = labels.editor %}
+  {% if citation.authors.size > 1 %}{% assign editor_label = labels.editors | default: labels.editor %}{% endif %}
+{% endif %}
 <article class="citation">
-  <div class="citation-details"><span>{{ site.data.types[citation.type].text }}</span> · {{ citation.publisher | escape }} · <time datetime="{{ publication_date }}">{{ publication_date }}</time></div>
+  <div class="citation-details"><span>{{ publication_type | escape }}</span> · {{ publisher | escape }} · <time datetime="{{ publication_date }}">{{ publication_date }}</time></div>
   <a class="citation-title" href="{{ citation.link }}">{{ citation.title | escape }}</a>
-  <p class="citation-authors">{{ citation.authors | join: ', ' | escape }}{% if citation.type == "book" %}（編）{% endif %}</p>
+  <p class="citation-authors">{{ citation.authors | join: ', ' | escape }}{% if citation.type == "book" %}{{ editor_label }}{% endif %}</p>
   <a class="citation-doi" href="{{ citation.link }}">{{ citation.id | remove_first: 'doi:' }}</a>
 </article>

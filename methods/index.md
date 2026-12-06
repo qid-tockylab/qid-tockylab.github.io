@@ -1,4 +1,6 @@
 ---
+lang: ja
+translation_key: methods
 title: Tocky・解析手法
 nav:
   order: 2

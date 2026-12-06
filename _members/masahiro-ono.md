@@ -1,8 +1,13 @@
 ---
 name: Masahiro Ono (小野昌弘)
+lang: ja
+translation_key: masahiro-ono
 role: principal-investigator
 description: 教授
 affiliation: 熊本大学 ヒトレトロウイルス学共同研究センター 定量免疫動態学分野
+en:
+  description: Professor
+  affiliation: Division of Quantitative Immunodynamics, Joint Research Center for Human Retrovirus Infection, Kumamoto University
 permalink: /members/masahiro-ono/
 ---
 

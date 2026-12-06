@@ -1,4 +1,6 @@
 ---
+lang: ja
+translation_key: contact
 title: Contact
 nav:
   order: 5

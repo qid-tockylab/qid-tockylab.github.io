@@ -3,7 +3,7 @@
   {% include meta.html %}
   {% include styles.html %}
   <script src="{{ '/assets/navigation.js' | relative_url }}" defer></script>
-  {% if page.url == '/publications/' %}
+  {% if page.translation_key == 'publications' %}
     <script src="{{ '/assets/search.js' | relative_url }}" defer></script>
   {% endif %}
 </head>

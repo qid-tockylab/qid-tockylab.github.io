@@ -1,1 +1,3 @@
-<p class="search-info" role="status" aria-live="polite"></p>
+{% assign language = page.lang | default: site.lang %}
+{% assign labels = site.data.publication_labels[language] %}
+<p class="search-info" role="status" aria-live="polite" data-count="{{ labels.count | escape }}" data-empty="{{ labels.empty | escape }}"></p>

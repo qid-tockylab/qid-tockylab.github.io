@@ -1,7 +1,9 @@
+{% assign language = page.lang | default: site.lang %}
+{% assign labels = site.data.publication_labels[language] %}
 <div class="search-box" role="search">
-  <label for="publication-search">文献を検索</label>
+  <label for="publication-search">{{ labels.label }}</label>
   <div>
-    <input id="publication-search" type="search" placeholder="タイトル、著者、雑誌名、資料の種類、DOI">
-    <button type="button" disabled>クリア</button>
+    <input id="publication-search" type="search" placeholder="{{ labels.placeholder | escape }}">
+    <button type="button" disabled>{{ labels.clear }}</button>
   </div>
 </div>

@@ -1,4 +1,6 @@
 ---
+lang: ja
+translation_key: research
 title: 研究内容
 nav:
   order: 1

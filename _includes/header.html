@@ -1,15 +1,18 @@
 <header class="masthead">
-  <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} ホーム">
+  <a class="brand" href="{{ ui.home | relative_url }}" aria-label="{{ site.title }} {{ ui.home_label }}">
     <img src="{{ '/images/tocky-round-emblem.png' | relative_url }}" alt="" width="46" height="47">
     <span>{{ site.title }}</span>
   </a>
+  {% if counterpart %}
+    <a class="language-link" href="{{ counterpart.url | relative_url }}" lang="{{ ui.alternate }}" hreflang="{{ ui.alternate }}">{{ ui.alternate_label }}</a>
+  {% endif %}
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-    <span class="menu-lines" aria-hidden="true"></span> メニュー
+    <span class="menu-lines" aria-hidden="true"></span> {{ ui.menu }}
   </button>
-  <nav id="primary-nav" aria-label="主なページ">
-    {% assign nav_pages = site.pages | where_exp: "item", "item.nav" | sort: "nav.order" %}
+  <nav id="primary-nav" aria-label="{{ ui.navigation }}">
+    {% assign nav_pages = site.pages | where_exp: "item", "item.nav" | where: "lang", lang | sort: "nav.order" %}
     {% for item in nav_pages %}
-      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.collection == 'members' and item.url == '/team/' %} aria-current="location"{% endif %}>{{ item.title }}</a>
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.layout == 'member' and item.translation_key == 'team' %} aria-current="location"{% endif %}>{{ item.title }}</a>
     {% endfor %}
   </nav>
 </header>

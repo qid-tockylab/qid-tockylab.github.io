@@ -5,7 +5,7 @@ Visit **[qid-tockylab.github.io](https://qid-tockylab.github.io)** 🚀
 **Division of Quantitative Immunodynamics**  
 熊本大学 ヒトレトロウイルス学共同研究センター
 
-[研究室ホームページ](https://qid-tockylab.github.io/)
+[研究室ホームページ](https://qid-tockylab.github.io/) · [English](https://qid-tockylab.github.io/en/)
 
 一つのウイルスに対する免疫応答には、抗原特異性の異なる多くのT細胞クローンが関わります。感染した組織では、あるT細胞が抗原に応答し始めたとき、別のT細胞はすでに刺激を繰り返し受け、さらに別の細胞では応答が収まりつつあります。こうした個々の細胞の活動が、集団としての感染防御や炎症をどのように形づくるのでしょうか。
 
@@ -26,3 +26,9 @@ Quantitative Immunodynamics (QID) · *Quantitativa Immunitatis Dynamica* · 定�
 ---
 
 This website uses the [Greene Lab Website Template](https://github.com/greenelab/lab-website-template).
+
+## 日本語版・英語版の更新
+
+日本語の各ページに対応する英文原稿は `en/` にあります。ページを追加するときは、日本語版と英語版に同じ `translation_key` を指定し、`lang` をそれぞれ `ja`、`en` とします。ヘッダーの言語切替リンクはこの組み合わせから生成されます。
+
+文献一覧は両言語で同じ引用データを使用します。ソフトウェアの説明は `_data/projects.yaml` の `task`・`description` と `task_en`・`description_en` を一緒に更新してください。著作権・利用条件の本文は [CONTENT-NOTICE.md](CONTENT-NOTICE.md) にまとめています。

@@ -56,6 +56,7 @@ button:disabled { cursor: default; }
   font-weight: 550;
 }
 #primary-nav a:hover, #primary-nav a[aria-current] { color: var(--link); box-shadow: inset 0 -2px var(--link); }
+.language-link { margin-inline-start: auto; padding: .55rem .35rem; font-size: .94rem; white-space: nowrap; }
 .menu-toggle { display: none; }
 
 main > section {
@@ -89,6 +90,7 @@ main p a { text-decoration-color: #8caebb; }
 .opening-heading { grid-area: heading; }
 .institution { color: var(--muted); font-size: .9rem; font-weight: 600; letter-spacing: .03em; }
 .opening h1 { margin: .3rem 0 .2rem; font-size: clamp(2.6rem, 4.4vw, 4rem); letter-spacing: .025em; }
+.opening h1:lang(en) { font-size: clamp(2rem, 3.6vw, 3.55rem); line-height: 1.2; letter-spacing: 0; }
 .english-name { color: #455b68; font: 400 clamp(1.1rem, 1.7vw, 1.58rem)/1.45 Georgia, serif; margin: 0; }
 .opening-heading::after {
   content: "";
@@ -177,6 +179,7 @@ figcaption { margin-top: .8rem; color: var(--muted); font-size: .9rem; line-heig
   .home-page main > section:first-child { padding-block: 2.15rem 2.6rem; }
   .opening { grid-template-columns: 1fr; grid-template-areas: "heading" "question" "crest" "method"; }
   .opening h1 { font-size: clamp(1.95rem, 7.8vw, 2.85rem); }
+  .opening h1:lang(en) { font-size: clamp(1.65rem, 7.7vw, 2.4rem); }
   .institution { font-size: .84rem; }
   .institution span { display: inline-block; }
   .english-name { font-size: 1.12rem; }
@@ -189,4 +192,13 @@ figcaption { margin-top: .8rem; color: var(--muted); font-size: .9rem; line-heig
   .tool-logo { width: 3.5rem; margin-inline-start: .75rem; }
   .highlights a + a { border-left: 0; border-top: 1px solid var(--line); }
   .division-footer > div { flex-direction: column; align-items: start; gap: .5rem; }
+}
+
+@media (max-width: 23rem) {
+  .masthead { padding-inline: .75rem; }
+  .masthead .brand { gap: .4rem; }
+  .masthead .brand img { width: 1.9rem; }
+  .masthead .brand span { font-size: 1.14rem; }
+  .language-link { padding-inline: .2rem; }
+  .has-menu .menu-toggle { padding-inline: .55rem; }
 }

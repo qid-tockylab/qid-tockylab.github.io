@@ -157,30 +157,38 @@ error:
 paper:
   icon: fa-solid fa-scroll
   text: 原著論文
+  text_en: Research article
   tooltip: Paper
 
 book:
   icon: fa-solid fa-book
   text: 編著書
+  text_en: Edited book
   tooltip: Book
 
 chapter:
   text: 書籍の章
+  text_en: Book chapter
 
 commentary:
   text: 論説・解説
+  text_en: Commentary
 
 theory:
   text: 理論論文
+  text_en: Theoretical article
 
 letter:
   text: レター
+  text_en: Letter
 
 case-report:
   text: 症例報告
+  text_en: Case report
 
 protocol:
   text: 実験プロトコル
+  text_en: Experimental protocol
 
 article:
   icon: fa-solid fa-newspaper
@@ -195,6 +203,7 @@ journal:
 preprint:
   icon: fa-regular fa-eye
   text: プレプリント
+  text_en: Preprint
   tooltip: Preprint
 
 unpublished:
@@ -241,6 +250,8 @@ package:
 
 review:
   text: 総説
+  text_en: Review
 
 abstract:
   text: 学会抄録
+  text_en: Conference abstract

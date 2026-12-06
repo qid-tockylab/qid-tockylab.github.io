@@ -1,0 +1,28 @@
+ja:
+  home: /
+  home_label: ホーム
+  skip: 本文へ
+  menu: メニュー
+  navigation: 主なページ
+  alternate: en
+  alternate_label: English
+  locale: ja_JP
+  crest_alt: 定量免疫動態学分野のTocky紋章
+  institution: 熊本大学 ヒトレトロウイルス学共同研究センター
+  division: 定量免疫動態学分野
+  notice: 著作権・利用条件
+  notice_url: /content-notice/
+en:
+  home: /en/
+  home_label: Home
+  skip: Skip to content
+  menu: Menu
+  navigation: Main navigation
+  alternate: ja
+  alternate_label: 日本語
+  locale: en_GB
+  crest_alt: Tocky crest of the Division of Quantitative Immunodynamics
+  institution: Joint Research Center for Human Retrovirus Infection, Kumamoto University
+  division: Division of Quantitative Immunodynamics
+  notice: Copyright and reuse
+  notice_url: /en/content-notice/

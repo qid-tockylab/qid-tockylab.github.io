@@ -1,4 +1,8 @@
 ---
+lang: ja
+translation_key: content-notice
+content_lang: en
+description: QID-TockyLabの紋章、文章、図版の利用条件と出典。
 title: 著作権・利用条件
 permalink: /content-notice/
 ---

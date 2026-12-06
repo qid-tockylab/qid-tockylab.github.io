@@ -1,10 +1,15 @@
+{% assign lang = page.lang | default: site.lang %}
+{% assign ui = site.data.interface[lang] %}
+{% if page.translation_key %}
+  {% assign counterpart = site.pages | concat: site.members | where: 'translation_key', page.translation_key | where: 'lang', ui.alternate | first %}
+{% endif %}
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="{{ lang }}">
   {% include head.html %}
-  <body{% if page.url == '/' %} class="home-page"{% endif %}>
-    <a class="skip-link" href="#main">本文へ</a>
+  <body{% if page.translation_key == 'home' %} class="home-page"{% endif %}>
+    <a class="skip-link" href="#main">{{ ui.skip }}</a>
     {% include header.html %}
-    <main id="main">
+    <main id="main"{% if page.content_lang %} lang="{{ page.content_lang }}"{% endif %}>
       {% include content.html content=content %}
     </main>
     {% include footer.html %}
