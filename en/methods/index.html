@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  
+
+
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tocky &amp; Methods | qid-tockylab</title>
+<meta name="description" content="How Nr4a3-Tocky records T-cell responses, what Timer Angle and Timer Intensity tell us, and five tools for analysing flow cytometry and single-cell data.">
+<link rel="icon" type="image/png" href="/images/icon.png">
+<link rel="canonical" href="https://qid-tockylab.github.io/en/methods/">
+
+<link rel="alternate" hreflang="en" href="https://qid-tockylab.github.io/en/methods/">
+<link rel="alternate" hreflang="ja" href="https://qid-tockylab.github.io/methods/">
+
+<meta property="og:title" content="Tocky &amp; Methods | qid-tockylab">
+<meta property="og:site_name" content="qid-tockylab">
+<meta property="og:description" content="How Nr4a3-Tocky records T-cell responses, what Timer Angle and Timer Intensity tell us, and five tools for analysing flow cytometry and single-cell data.">
+<meta property="og:url" content="https://qid-tockylab.github.io/en/methods/">
+<meta property="og:image" content="https://qid-tockylab.github.io/images/share.jpg">
+<meta property="og:image:alt" content="Tocky crest of the Division of Quantitative Immunodynamics">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tocky &amp; Methods | qid-tockylab">
+<meta name="twitter:description" content="How Nr4a3-Tocky records T-cell responses, what Timer Angle and Timer Intensity tell us, and five tools for analysing flow cytometry and single-cell data.">
+<meta name="twitter:image" content="https://qid-tockylab.github.io/images/share.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Tocky & Methods",
+  "description": "How Nr4a3-Tocky records T-cell responses, what Timer Angle and Timer Intensity tell us, and five tools for analysing flow cytometry and single-cell data.",
+  "url": "https://qid-tockylab.github.io/en/methods/",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Division of Quantitative Immunodynamics",
+    "logo": "https://qid-tockylab.github.io/images/icon.png"
+  }
+}
+</script>
+
+  <link rel="stylesheet" href="/assets/division.css">
+
+  <script src="/assets/navigation.js" defer></script>
+  
+</head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="masthead">
+  <a class="brand" href="/en/" aria-label="qid-tockylab Home">
+    <img src="/images/tocky-round-emblem.png" alt="" width="46" height="47">
+    <span>qid-tockylab</span>
+  </a>
+  
+    <a class="language-link" href="/methods/" lang="ja" hreflang="ja">日本語</a>
+  
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+    <span class="menu-lines" aria-hidden="true"></span> Menu
+  </button>
+  <nav id="primary-nav" aria-label="Main navigation">
+    
+    
+      <a href="/en/research/">Research</a>
+    
+      <a href="/en/methods/" aria-current="page">Tocky &amp; Methods</a>
+    
+      <a href="/en/publications/">Publications</a>
+    
+      <a href="/en/team/">Members</a>
+    
+      <a href="/en/contact/">Contact</a>
+    
+  </nav>
+</header>
+
+    <main id="main">
+      <!--
+  modify main content of page:
+  - add section breaks
+  - attach section properties
+  - filter out blank sections
+-->
+
+
+
+
+
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <h1 id="tocky--methods">Tocky &amp; Methods</h1>
+
+<h2 id="reporter">Measuring the timing of T-cell receptor signalling</h2>
+
+<p>The idea for Nr4a3-Tocky came from analysing gene expression. We used canonical correspondence analysis (CCA) to compare T cells in the thymus and the periphery. In both settings, expression of <em>Nr4a3</em> was strongly associated with T-cell receptor (TCR) stimulation. We developed a reporter in which transcription of <em>Nr4a3</em> drives the production of a fluorescent Timer protein.</p>
+
+<p>Finding <em>Nr4a3</em> in the expression data suggested what to measure in the next experiment. Once we could measure Timer fluorescence, we needed to work out what each cell’s blue and red signals could tell us about its response.</p>
+
+<h3 id="what-do-the-colour-and-intensity-tell-us">What do the colour and intensity tell us?</h3>
+
+<p>Newly produced Timer protein fluoresces blue and turns red as it matures. While transcription continues, new blue protein appears as red protein accumulates. When transcription stops, red fluorescence persists. If transcription resumes, new blue protein appears alongside the red.</p>
+
+<p><strong>Timer Angle</strong> describes the balance of blue and red fluorescence. Even in cells collected at the same time, it can help distinguish earlier from later stages of the response and reveal differences in how frequently transcription recurs. <strong>Timer Intensity</strong> measures the strength of the fluorescence signal. Comparing cells at a similar Timer Angle lets us assess the magnitude of transcriptional responses at a comparable stage.</p>
+
+<p><a href="https://doi.org/10.1083/jcb.201711048">Introducing Tocky (Bending et al., 2018)</a> · <a href="https://doi.org/10.2142/biophysico.bppb-v21.s010">Interpreting timing and frequency (Ono, 2024)</a></p>
+
+<h3 id="foxp3-tocky">Measuring transcription with Foxp3-Tocky</h3>
+
+<p>In Foxp3-Tocky, transcription of <em>Foxp3</em> drives Timer production. We can distinguish cells that have recently begun transcribing <em>Foxp3</em> from cells that sustain frequent transcription, and examine how these populations change over the course of inflammation. <a href="/en/research/#foxp3">Foxp3 and T-cell activation</a></p>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<h2 id="software">Tools for analysing T-cell responses</h2>
+
+<nav class="tool-index" aria-label="Analysis tools">
+<a href="#tockyprep">TockyPrep</a><a href="#tockylocus">TockyLocus</a><a href="#gatingtree">GatingTree</a><a href="#tockyconvnet">TockyConvNet</a><a href="#canonicaltockyseq">CanonicalTockySeq</a>
+</nav>
+
+<div class="listing">
+
+
+
+
+
+
+  
+
+  
+
+  
+    
+
+    
+
+<article class="tool" id="tockyprep">
+  
+  <h3 lang="en">TockyPrep</h3>
+  <p class="tool-task">Compare Timer fluorescence across experiments</p>
+  <p>TockyPrep standardises preprocessing so that Timer fluorescence can be compared across experiments. It puts the blue and red signals on a common scale and calculates Timer Angle and Timer Intensity. Use <a href="#tockylocus">TockyLocus</a> to quantify the cells in each region of the distribution.</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/TockyPrep/">Documentation</a>
+    <a href="https://github.com/MonoTockyLab/TockyPrep">GitHub</a>
+    
+    <a href="https://doi.org/10.1186/s12859-025-06058-8">Paper</a>
+  </div>
+  
+</article>
+
+  
+    
+
+    
+
+<article class="tool" id="tockylocus">
+  
+  <h3 lang="en">TockyLocus</h3>
+  <p class="tool-task">Measure the fractions of cells starting or sustaining transcription</p>
+  <p>After preprocessing with <a href="#tockyprep">TockyPrep</a>, TockyLocus divides the continuous blue–red fluorescence distribution into regions corresponding to transcriptional states, including onset and persistence. It measures the fraction of cells in each region.</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/TockyLocus/">Documentation</a>
+    <a href="https://github.com/MonoTockyLab/TockyLocus">GitHub</a>
+    
+    <a href="https://doi.org/10.1093/biomethods/bpaf060">Paper</a>
+  </div>
+  
+</article>
+
+  
+    
+
+    
+
+<article class="tool" id="gatingtree">
+  <img class="tool-logo" src="/images/gatingtree-turtle.jpg" alt="GatingTree turtle" loading="lazy">
+  <h3 lang="en">GatingTree</h3>
+  <p class="tool-task">Find the cell populations that distinguish experimental groups</p>
+  <p>GatingTree searches multicolour flow cytometry data for combinations of markers that distinguish experimental groups. The resulting gates can be used to identify those populations in the next experiment.</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/GatingTree/articles/GatingTree_Workflow.html">Documentation</a>
+    <a href="https://github.com/MonoTockyLab/GatingTree">GitHub</a>
+    
+    <a href="https://doi.org/10.1002/cyto.a.24948">Paper</a>
+  </div>
+  
+</article>
+
+  
+    
+
+    
+
+<article class="tool" id="tockyconvnet">
+  
+  <h3 lang="en">TockyConvNet</h3>
+  <p class="tool-task">Identify where experimental conditions differ in the Timer distribution</p>
+  <p>TockyConvNet analyses images of Timer fluorescence distributions to locate the cells that account for differences between conditions. In Foxp3-Tocky, focusing on cells with frequent <em>Foxp3</em> transcription helped reveal the role of the regulatory element CNS2.</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/TockyConvNetPy/Workflow_CNS2.html">Documentation</a>
+    <a href="https://github.com/MonoTockyLab/TockyConvNetPy">GitHub (Python)</a>
+    <a href="https://github.com/MonoTockyLab/TockyConvNetR">GitHub (R)</a>
+    <a href="https://doi.org/10.1038/s41467-025-61279-y">Paper</a>
+  </div>
+  
+    
+      <figure class="figure ">
+  <img src="/images/TockyML_intro.jpg" alt="Diagram showing how Timer fluorescence distributions from Foxp3-Tocky mice with and without CNS2 are converted to images and compared using a convolutional neural network and Grad-CAM." loading="lazy">
+  <figcaption>Machine learning applied to Timer fluorescence data. Adapted from <a href="https://doi.org/10.1038/s41467-025-61279-y">Irie et al., Nature Communications (2025)</a>.</figcaption>
+</figure>
+
+    
+  
+</article>
+
+  
+    
+
+    
+
+<article class="tool" id="canonicaltockyseq">
+  
+  <h3 lang="en">CanonicalTockySeq</h3>
+  <p class="tool-task">Place single-cell gene expression on a time axis</p>
+  <p>CanonicalTockySeq uses the transcriptional response measured by Tocky as a time reference for single-cell RNA sequencing data. It lets us ask which groups of genes are active at each stage of the response to antigen.</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/CanonicalTockySeq/">Documentation</a>
+    <a href="https://github.com/MonoTockyLab/CanonicalTockySeq">GitHub</a>
+    
+    <a href="https://www.biorxiv.org/content/10.64898/2026.03.10.710825v1">Preprint</a>
+  </div>
+  
+</article>
+
+  
+
+</div>
+  </section>
+
+
+    </main>
+    <footer class="division-footer">
+  <div>
+    <a class="footer-title" href="/en/">qid-tockylab</a>
+    <span>Joint Research Center for Human Retrovirus Infection, Kumamoto University<br>Division of Quantitative Immunodynamics</span>
+  </div>
+  <div>
+    <a href="/en/content-notice/">Copyright and reuse</a>
+    <a lang="en" href="https://github.com/qid-tockylab">GitHub</a>
+  </div>
+</footer>
+
+  </body>
+</html>

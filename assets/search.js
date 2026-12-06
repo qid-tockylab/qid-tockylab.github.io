@@ -1,7 +1,7 @@
 const searchInput = document.getElementById("publication-search");
 const clearSearch = document.querySelector(".search-box button");
 const records = [...document.querySelectorAll(".citation")];
-const yearHeadings = document.querySelectorAll("h3[id]");
+const yearHeadings = document.querySelectorAll(".listing > h3[id]");
 const searchStatus = document.querySelector(".search-info");
 
 function filterPublications() {
@@ -18,7 +18,8 @@ function filterPublications() {
     while (record?.matches(".citation") && record.hidden) record = record.nextElementSibling;
     heading.hidden = !record?.matches(".citation");
   }
-  searchStatus.textContent = query ? `${records.length}件中${found}件` : "";
+  const message = found ? searchStatus.dataset.count : searchStatus.dataset.empty;
+  searchStatus.textContent = query ? message.replace("{found}", found).replace("{total}", records.length) : "";
   clearSearch.disabled = !searchInput.value;
 }
 
