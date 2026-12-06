@@ -182,9 +182,11 @@ figcaption { margin-top: .8rem; color: var(--muted); font-size: .9rem; line-heig
   .english-name { font-size: 1.12rem; }
   .opening-heading::after { margin-block: 1.25rem; }
   .opening-question { margin-bottom: 0; font-size: 1rem; }
-  .crest { width: min(90%, 21rem); margin-block: .7rem 1rem; }
+  .crest { width: min(64%, 15rem); margin-block: .5rem .75rem; }
   .reading-routes a { padding-inline: .8rem; }
   .contents, .highlights, .contact-layout { grid-template-columns: 1fr; }
+  .contact-layout figure { width: min(85%, 18rem); margin-inline: auto; }
+  .tool-logo { width: 3.5rem; margin-inline-start: .75rem; }
   .highlights a + a { border-left: 0; border-top: 1px solid var(--line); }
   .division-footer > div { flex-direction: column; align-items: start; gap: .5rem; }
 }
