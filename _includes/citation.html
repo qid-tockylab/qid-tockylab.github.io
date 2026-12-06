@@ -1,7 +1,0 @@
-{% assign citation = include.entry %}
-<article class="citation">
-  <div class="citation-details"><span>{{ site.data.types[citation.type].text }}</span> · {{ citation.publisher | escape }} · <time datetime="{{ citation.date | date: '%Y-%m-%d' }}">{{ citation.date | date: '%Y-%m-%d' }}</time></div>
-  <a class="citation-title" href="{{ citation.link }}">{{ citation.title | escape }}</a>
-  <p class="citation-authors">{{ citation.authors | join: ', ' | escape }}</p>
-  <a class="citation-doi" href="{{ citation.link }}">{{ citation.id | remove_first: 'doi:' }}</a>
-</article>
