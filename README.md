@@ -27,14 +27,6 @@ We developed a reporter called Nr4a3-Tocky to measure how individual T cells res
 
 [Publications](https://qid-tockylab.github.io/en/publications/) · [Members](https://qid-tockylab.github.io/en/team/) · [Contact](https://qid-tockylab.github.io/en/contact/)
 
-### Updating the English and Japanese pages
-
-English pages are in `en/`. When adding a page, give both versions the same `translation_key` and set `lang` to `en` or `ja` as appropriate. The site uses these fields to link each page to its translation in the header.
-
-Both versions use the same [citation data](_data/citations.yaml). When editing a software entry in [_data/projects.yaml](_data/projects.yaml), update the Japanese fields (`task`, `description`) and their English counterparts (`task_en`, `description_en`) together.
-
-The site uses the [Greene Lab Website Template](https://github.com/greenelab/lab-website-template). See [LICENSE.md](LICENSE.md) for the template licence and [CONTENT-NOTICE.md](CONTENT-NOTICE.md) for credits and reuse terms for the lab’s text, artwork and figures.
-
 ---
 
 ## 定量免疫動態学分野について
