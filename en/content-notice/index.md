@@ -5,4 +5,4 @@ lang: en
 translation_key: content-notice
 ---
 
-{{ 'CONTENT-NOTICE.md' | file_read | regex_replace: '\A---\r?\n.*?\r?\n---\r?\n', '' }}
+{{ 'CONTENT-NOTICE.md' | file_read | regex_replace: '\A---\r?\n.*?\r?\n---\r?\n', '' | remove: ' (小野昌弘)' }}

@@ -2,7 +2,7 @@
 title: Home
 lang: en
 translation_key: home
-description: The Division of Quantitative Immunodynamics at Kumamoto University studies how individual T cells responding to antigen collectively shape protection against infection and inflammation.
+description: The Division of Quantitative Immunodynamics at Kumamoto University studies how individual T cells responding to antigen collectively shape protection against infection and the course of inflammation.
 ---
 
 <div class="opening">

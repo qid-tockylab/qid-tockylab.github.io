@@ -9,7 +9,7 @@ description: Search publications by Professor Masahiro Ono and works cited on th
 
 # Publications
 
-This bibliography brings together Professor Masahiro Ono’s publications and works cited on this site. It includes collaborations with researchers in Japan and abroad that began before the division was established.
+This bibliography brings together publications by Professor Masahiro Ono and works cited on this site. It includes collaborations with researchers in Japan and abroad that began before the division was established.
 
 ## Selected work
 

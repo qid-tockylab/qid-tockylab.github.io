@@ -14,7 +14,7 @@ description: How Nr4a3-Tocky records T-cell responses, what Timer Angle and Time
 
 The idea for Nr4a3-Tocky came from analysing gene expression. We used canonical correspondence analysis (CCA) to compare T cells in the thymus and the periphery. In both settings, expression of *Nr4a3* was strongly associated with T-cell receptor (TCR) stimulation. We developed a reporter in which transcription of *Nr4a3* drives the production of a fluorescent Timer protein.
 
-Finding *Nr4a3* in the expression data suggested what to measure in the next experiment. Once we could measure Timer fluorescence, we needed to work out what each cell’s blue and red signals could tell us about its response.
+Finding *Nr4a3* in the expression data suggested what to measure in the next experiment. Once we could measure Timer fluorescence, we needed to work out what each cell’s blue and red signals could tell us about its response. Our division develops both new ways to measure these responses and methods for interpreting the resulting data.
 
 ### What do the colour and intensity tell us?
 

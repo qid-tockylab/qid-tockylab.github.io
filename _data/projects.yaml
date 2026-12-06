@@ -36,7 +36,7 @@
   task: 条件による違いがタイマー蛍光の分布のどこに現れるかを調べる
   description: TockyConvNetは、タイマー蛍光の分布を画像として解析し、実験条件による違いがどの細胞に現れるかを捉えます。Foxp3-Tockyへの応用では、Foxp3の転写が高頻度で起きる細胞に着目することで、転写調節領域CNS2の役割を明らかにしました。
   task_en: Identify where experimental conditions differ in the Timer distribution
-  description_en: TockyConvNet analyses images of Timer fluorescence distributions to locate the cells that account for differences between conditions. In Foxp3-Tocky, focusing on cells with frequent *Foxp3* transcription helped reveal the role of the regulatory element CNS2.
+  description_en: TockyConvNet analyses Timer fluorescence distributions as images to identify the regions that differ between experimental conditions. In Foxp3-Tocky, focusing on cells with frequent *Foxp3* transcription helped reveal the role of the regulatory element CNS2.
   guide: https://monotockylab.github.io/TockyConvNetPy/Workflow_CNS2.html
   repository: https://github.com/MonoTockyLab/TockyConvNetPy
   repository_r: https://github.com/MonoTockyLab/TockyConvNetR

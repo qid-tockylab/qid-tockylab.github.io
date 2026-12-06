@@ -62,7 +62,7 @@ How do the developmental paths of CD4 and CD8 T cells differ when we compare cel
 ## What puts the brakes on activated T cells?
 {:#foxp3}
 
-Foxp3 regulates gene expression in activated T cells by interacting with other transcription factors that respond to TCR stimulation. We study Foxp3 as one mechanism that restrains a T-cell response. We ask when Foxp3 transcription begins in response to TCR stimulation or cytokines, and under what conditions it is sustained.
+Foxp3 regulates gene expression in activated T cells by interacting with other transcription factors that respond to TCR stimulation. We think Foxp3 is one of the mechanisms that restrain T-cell responses. We ask when Foxp3 transcription begins in response to TCR stimulation or cytokines, and under what conditions it is sustained.
 
 Foxp3-Tocky distinguishes cells that have just begun to transcribe Foxp3 during inflammation from cells that continue to transcribe it frequently. Measuring only the proportion of Foxp3-positive cells makes it difficult to distinguish the arrival of newly positive cells from sustained transcription in the others. In people with severe COVID-19, strong activation and reduced FOXP3 expression coexisted in lung CD4 T cells. This suggests that negative feedback on activation may be insufficient. [Foxp3 transcriptional dynamics (Bending et al., 2018)](https://doi.org/10.15252/embj.201899013) · [Single-cell analysis of severe COVID-19 (Kalfaoglu et al., 2020)](https://doi.org/10.3389/fimmu.2020.589380)
 

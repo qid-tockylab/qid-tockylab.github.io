@@ -4,15 +4,17 @@ layout: default
 {% if page.lang == 'en' %}
   {% assign member = site.members | where: 'translation_key', page.translation_key | first %}
   {% assign details = member.en %}
+  {% assign display_name = page.title %}
   {% assign team_url = '/en/team/' %}
   {% assign team_label = 'Members' %}
 {% else %}
   {% assign member = page %}
   {% assign details = page %}
+  {% assign display_name = member.name %}
   {% assign team_url = '/team/' %}
   {% assign team_label = 'メンバー' %}
 {% endif %}
 <p class="back-link"><a href="{{ team_url | relative_url }}">{{ team_label }}</a></p>
-<h1>{{ member.name | escape }}</h1>
+<h1>{{ display_name | escape }}</h1>
 <p class="member-role">{{ details.description | default: member.description | escape }}<br>{{ details.affiliation | default: member.affiliation | escape }}</p>
 {{ content }}
