@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  
+
+
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tocky・解析手法 | qid-tockylab</title>
+<meta name="description" content="Nr4a3-Tockyの原理、Timer AngleとTimer Intensityの読み方、実験と計算をつなぐ五つの解析ツールを紹介します。">
+<link rel="icon" type="image/png" href="/images/icon.png">
+<link rel="canonical" href="https://qid-tockylab.github.io/methods/">
+<meta property="og:title" content="Tocky・解析手法 | qid-tockylab">
+<meta property="og:site_name" content="qid-tockylab">
+<meta property="og:description" content="Nr4a3-Tockyの原理、Timer AngleとTimer Intensityの読み方、実験と計算をつなぐ五つの解析ツールを紹介します。">
+<meta property="og:url" content="https://qid-tockylab.github.io/methods/">
+<meta property="og:image" content="https://qid-tockylab.github.io/images/share.jpg">
+<meta property="og:image:alt" content="定量免疫動態学分野のTocky紋章">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tocky・解析手法 | qid-tockylab">
+<meta name="twitter:description" content="Nr4a3-Tockyの原理、Timer AngleとTimer Intensityの読み方、実験と計算をつなぐ五つの解析ツールを紹介します。">
+<meta name="twitter:image" content="https://qid-tockylab.github.io/images/share.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Tocky・解析手法",
+  "description": "Nr4a3-Tockyの原理、Timer AngleとTimer Intensityの読み方、実験と計算をつなぐ五つの解析ツールを紹介します。",
+  "url": "https://qid-tockylab.github.io/methods/",
+  "inLanguage": "ja",
+  "publisher": {
+    "@type": "Organization",
+    "name": null,
+    "logo": "https://qid-tockylab.github.io/images/icon.png"
+  }
+}
+</script>
+
+  <link rel="stylesheet" href="/assets/division.css">
+
+  <script src="/assets/navigation.js" defer></script>
+  
+</head>
+
+  <body>
+    <a class="skip-link" href="#main">本文へ</a>
+    <header class="masthead">
+  <a class="brand" href="/" aria-label="qid-tockylab ホーム">
+    <img src="/images/tocky-round-emblem.png" alt="" width="46" height="47">
+    <span>qid-tockylab</span>
+  </a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+    <span class="menu-lines" aria-hidden="true"></span> メニュー
+  </button>
+  <nav id="primary-nav" aria-label="主なページ">
+    
+    
+      <a href="/research/">研究内容</a>
+    
+      <a href="/methods/" aria-current="page">Tocky・解析手法</a>
+    
+      <a href="/publications/">研究業績</a>
+    
+      <a href="/team/">メンバー</a>
+    
+      <a href="/contact/">Contact</a>
+    
+  </nav>
+</header>
+
+    <main id="main">
+      <!--
+  modify main content of page:
+  - add section breaks
+  - attach section properties
+  - filter out blank sections
+-->
+
+
+
+
+
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <h1 id="tocky解析手法">Tocky・解析手法</h1>
+
+<h2 id="reporter">T細胞受容体シグナルの時間動態を測る</h2>
+
+<p>Nr4a3-Tockyの出発点は、遺伝子発現データの解析でした。正準対応分析（CCA）を用いて胸腺と末梢のT細胞を比較したところ、どちらでもTCR刺激を受けた細胞と強く相関する遺伝子として、Nr4a3が浮かび上がりました。そこで、Nr4a3の転写に伴って蛍光タイマータンパク質が作られるレポーターを開発しました。</p>
+
+<p>Nr4a3を見いだしたように、データの解析から次の実験で何を測るかが決まることがあります。逆に、蛍光タイマーのように新しい測定法を作ると、そのデータから生物学的な意味を読み取るための解析法も必要になります。当分野では、この両方に取り組んでいます。</p>
+
+<h3 id="蛍光の色と強さから何を読み取るのか">蛍光の色と強さから何を読み取るのか</h3>
+
+<p>蛍光タイマーは、作られた直後は青く光り、成熟すると赤く光ります。転写が続く細胞では、赤が蓄積する一方で新しい青が加わります。転写が止まると赤が残り、再び転写が誘導されると、その赤に新しい青が重なります。したがって、同じ時点で採取した細胞でも、青と赤のバランス（Timer Angle）から、転写開始後の応答の順序や、転写が繰り返される頻度の違いを読み取れます。さらに、同じTimer Angleにある細胞の蛍光強度（Timer Intensity）を比べると、応答の段階をそろえて転写応答の大きさを評価できます。</p>
+
+<p><a href="https://doi.org/10.1083/jcb.201711048">最初のTocky論文（Bendingら、2018年）</a> ／ <a href="https://doi.org/10.2142/biophysico.bppb-v21.s010">時間と頻度をどう読み取るか（小野、2024年）</a></p>
+
+<h3 id="foxp3-tocky">Foxp3-Tockyで測る転写応答</h3>
+
+<p>Foxp3-Tockyでは、Foxp3の転写に伴ってタイマーが作られます。新たに転写を始めた細胞と、高い頻度で転写を維持する細胞を見分け、その違いを炎症の経過と対応づけます。<a href="/research/#foxp3">Foxp3とT細胞の活性化</a></p>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<h2 id="software">実験と計算をつなぐ解析手法</h2>
+
+<nav class="tool-index" aria-label="解析ツール">
+<a href="#tockyprep">TockyPrep</a><a href="#tockylocus">TockyLocus</a><a href="#gatingtree">GatingTree</a><a href="#tockyconvnet">TockyConvNet</a><a href="#canonicaltockyseq">CanonicalTockySeq</a>
+</nav>
+
+<div class="listing">
+
+
+
+
+
+
+  
+
+  
+
+  
+    
+
+    
+<article class="tool" id="tockyprep">
+  
+  <h3 lang="en">TockyPrep</h3>
+  <p class="tool-task">実験間でタイマー蛍光を比較する</p>
+  <p>TockyPrepは、実験間でタイマー蛍光を比較できるようにデータの前処理を標準化します。青と赤の蛍光を共通の尺度にそろえ、Timer AngleとTimer Intensityを求めます。領域ごとの定量には<a href="#tockylocus">TockyLocus</a>を用います。</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/TockyPrep/">使い方・ドキュメント</a>
+    <a href="https://github.com/MonoTockyLab/TockyPrep">GitHub</a>
+    
+    <a href="https://doi.org/10.1186/s12859-025-06058-8">論文</a>
+  </div>
+  
+</article>
+
+  
+    
+
+    
+<article class="tool" id="tockylocus">
+  
+  <h3 lang="en">TockyLocus</h3>
+  <p class="tool-task">転写の開始や持続に対応する細胞の割合を測る</p>
+  <p><a href="#tockyprep">TockyPrep</a>で前処理した青と赤の連続的な分布を、転写の開始や持続に対応する領域に分け、各領域にある細胞の割合を定量します。</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/TockyLocus/">使い方・ドキュメント</a>
+    <a href="https://github.com/MonoTockyLab/TockyLocus">GitHub</a>
+    
+    <a href="https://doi.org/10.1093/biomethods/bpaf060">論文</a>
+  </div>
+  
+</article>
+
+  
+    
+
+    
+<article class="tool" id="gatingtree">
+  <img class="tool-logo" src="/images/gatingtree-turtle.jpg" alt="GatingTreeのカメ" loading="lazy">
+  <h3 lang="en">GatingTree</h3>
+  <p class="tool-task">群間の違いを担う細胞を見つける</p>
+  <p>多色フローサイトメトリーのために開発したGatingTreeは、どのマーカーの組み合わせで実験群の違いが現れるかを探索します。その結果をゲーティングに使えるので、見つかった細胞集団を次の実験で同定できます。</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/GatingTree/articles/GatingTree_Workflow.html">使い方・ドキュメント</a>
+    <a href="https://github.com/MonoTockyLab/GatingTree">GitHub</a>
+    
+    <a href="https://doi.org/10.1002/cyto.a.24948">論文</a>
+  </div>
+  
+</article>
+
+  
+    
+
+    
+<article class="tool" id="tockyconvnet">
+  
+  <h3 lang="en">TockyConvNet</h3>
+  <p class="tool-task">条件による違いがタイマー蛍光の分布のどこに現れるかを調べる</p>
+  <p>TockyConvNetは、タイマー蛍光の分布を画像として解析し、実験条件による違いがどの細胞に現れるかを捉えます。Foxp3-Tockyへの応用では、Foxp3の転写が高頻度で起きる細胞に着目することで、転写調節領域CNS2の役割を明らかにしました。</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/TockyConvNetPy/Workflow_CNS2.html">使い方・ドキュメント</a>
+    <a href="https://github.com/MonoTockyLab/TockyConvNetPy">GitHub（Python）</a>
+    <a href="https://github.com/MonoTockyLab/TockyConvNetR">GitHub（R）</a>
+    <a href="https://doi.org/10.1038/s41467-025-61279-y">論文</a>
+  </div>
+  
+    <figure class="figure ">
+  <img src="/images/TockyML_intro.jpg" alt="Foxp3-TockyマウスとCNS2欠損マウスの蛍光分布を画像に変換し、畳み込みニューラルネットワークとGrad-CAMで両群の違いを可視化する流れ。" loading="lazy">
+  <figcaption>タイマー蛍光データを用いた機械学習の例。<a href="https://doi.org/10.1038/s41467-025-61279-y">Irieら、Nature Communications、2025年</a>の図を改変。</figcaption>
+</figure>
+
+  
+</article>
+
+  
+    
+
+    
+<article class="tool" id="canonicaltockyseq">
+  
+  <h3 lang="en">CanonicalTockySeq</h3>
+  <p class="tool-task">単一細胞の遺伝子発現に時間軸を与える</p>
+  <p>Tockyで測定した転写応答を時間の基準として、単一細胞RNAシーケンスのデータを解析します。これにより、抗原応答のどの段階で、どの遺伝子群が働くのかを調べられます。</p>
+
+  <div class="resource-links">
+    <a href="https://monotockylab.github.io/CanonicalTockySeq/">使い方・ドキュメント</a>
+    <a href="https://github.com/MonoTockyLab/CanonicalTockySeq">GitHub</a>
+    
+    
+  </div>
+  
+</article>
+
+  
+
+</div>
+  </section>
+
+
+    </main>
+    <footer class="division-footer">
+  <div>
+    <a class="footer-title" href="/">qid-tockylab</a>
+    <span>熊本大学 ヒトレトロウイルス学共同研究センター<br>定量免疫動態学分野</span>
+  </div>
+  <a lang="en" href="https://github.com/qid-tockylab">GitHub</a>
+</footer>
+
+  </body>
+</html>
