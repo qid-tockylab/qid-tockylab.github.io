@@ -23,4 +23,4 @@ Quantitative Immunodynamics (QID) · *Quantitativa Immunitatis Dynamica* · 定�
 
 ---
 
-このウェブサイトは [Greene Lab の Lab Website Template](https://github.com/greenelab/lab-website-template) を使用しています。
+This website uses the [Greene Lab Website Template](https://github.com/greenelab/lab-website-template).
