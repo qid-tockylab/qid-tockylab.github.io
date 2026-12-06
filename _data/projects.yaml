@@ -40,3 +40,4 @@
   description: Tockyで測定した転写応答を時間の基準として、単一細胞RNAシーケンスのデータを解析します。これにより、抗原応答のどの段階で、どの遺伝子群が働くのかを調べられます。
   guide: https://monotockylab.github.io/CanonicalTockySeq/
   repository: https://github.com/MonoTockyLab/CanonicalTockySeq
+  paper: https://www.biorxiv.org/content/10.64898/2026.03.10.710825v1
