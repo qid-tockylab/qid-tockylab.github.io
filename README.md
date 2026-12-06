@@ -2,11 +2,14 @@ Visit **[qid-tockylab.github.io](https://qid-tockylab.github.io)** 🚀
 
 # QID-TockyLab · 定量免疫動態学分野
 
+**QID** stands for **Q**uantitative **I**mmuno**d**ynamics (定量免疫動態学). In the lab’s Latin rendering, *Quantitativa Immunitatis Dynamica*, each word contributes one initial.
+
 [English](#about) · [日本語](#定量免疫動態学分野について)
 
 <img src="images/qid-tocky-matte-silver.png" width="360" alt="QID-TockyLab crest. A turtle and an ibis flank the Tocky emblem with its blue-to-red timer. ／ QID-TockyLabの紋章。カメとトキが、青から赤に変わるタイマーを描いたエンブレムを両側から支えています。">
 
-Quantitative Immunodynamics (QID) · *Quantitativa Immunitatis Dynamica* · 定量免疫动态学 · 定量免疫動態學
+定量免疫动态学（简体中文） · 定量免疫動態學（繁體中文）
+
 
 ## About
 
@@ -26,6 +29,10 @@ We developed a reporter called Nr4a3-Tocky to measure how individual T cells res
 “Dynamics” describes how individual T cells change their gene expression, phenotype and function over time as they respond to antigen, and how those changes shape the collective immune response. “Quantitative” describes how we approach these changes. We measure them experimentally, use AI and machine learning to interpret the data, and let what we learn guide the questions we ask next.
 
 [Publications](https://qid-tockylab.github.io/en/publications/) · [Members](https://qid-tockylab.github.io/en/team/) · [Contact](https://qid-tockylab.github.io/en/contact/)
+
+### About this site and reuse
+
+The site uses the [Greene Lab Website Template](https://github.com/greenelab/lab-website-template). See [LICENSE.md](LICENSE.md) for the template licence and [CONTENT-NOTICE.md](CONTENT-NOTICE.md) for credits and reuse terms for the lab’s text, artwork and figures.
 
 ---
 
