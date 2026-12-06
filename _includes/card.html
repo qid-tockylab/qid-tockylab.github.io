@@ -1,47 +1,16 @@
-{{ " " }}
-<div class="card" data-style="{{ include.style }}">
-  <a
-    {% if include.link %}
-      href="{{ include.link | relative_url | uri_escape }}"
-    {% endif %}
-    aria-label="{{ include.title | default: "card link" | regex_strip }}"
-    class="card-image"
-  >
-    <img
-      src="{{ include.image | relative_url | uri_escape }}"
-      alt="{{ include.title | default: "card image" | regex_strip }}"
-      loading="lazy"
-      {% include fallback.html %}
-    >
-  </a>
-
-  <div class="card-text">
-    {% if include.title %}
-      <a
-        {% if include.link %}
-          href="{{ include.link | relative_url | uri_escape }}"
-        {% endif %}
-        {% if include.tooltip %}
-          data-tooltip="{{ include.tooltip | xml_escape }}"
-        {% endif %}
-        class="card-title"
-      >
-        {{ include.title }}
-    </a>
-    {% endif %}
-
-    {% if include.subtitle %}
-      <span class="card-subtitle">{{ include.subtitle }}</span>
-    {% endif %}
-
-    {% if include.description %}
-      <p>
-        {{ include.description | markdownify | remove: "<p>" | remove: "</p>" }}
-      </p>
-    {% endif %}
-
-    {% if include.tags or include.repo %}
-      {% include tags.html tags=include.tags repo=include.repo %}
-    {% endif %}
+{% assign project = include.entry %}
+<article class="tool" id="{{ project.slug }}">
+  {% if project.image %}<img class="tool-logo" src="{{ project.image | relative_url }}" alt="GatingTreeのカメ" loading="lazy">{% endif %}
+  <h3 lang="en">{{ project.title }}</h3>
+  <p class="tool-task">{{ project.task }}</p>
+  {{ project.description | markdownify }}
+  <div class="resource-links">
+    {% if project.guide and project.guide != project.repository %}<a href="{{ project.guide }}">使い方・ドキュメント</a>{% endif %}
+    {% if project.repository %}<a href="{{ project.repository }}">{% if project.guide == project.repository %}GitHub・使い方{% elsif project.repository_r %}GitHub（Python）{% else %}GitHub{% endif %}</a>{% endif %}
+    {% if project.repository_r %}<a href="{{ project.repository_r }}">GitHub（R）</a>{% endif %}
+    {% if project.paper %}<a href="{{ project.paper }}">論文</a>{% endif %}
   </div>
-</div>
+  {% if project.slug == 'tockyconvnet' %}
+    {% include figure.html image='/images/TockyML_intro.jpg' alt='Foxp3-TockyマウスとCNS2欠損マウスの蛍光分布を画像に変換し、畳み込みニューラルネットワークとGrad-CAMで両群の違いを可視化する流れ。' caption='タイマー蛍光データを用いた機械学習の例。[Irieら、Nature Communications、2025年](https://doi.org/10.1038/s41467-025-61279-y)の図を改変。' %}
+  {% endif %}
+</article>

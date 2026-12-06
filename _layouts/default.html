@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-dark="false">
+<html lang="ja">
   {% include head.html %}
-  <body>
+  <body{% if page.url == '/' %} class="home-page"{% endif %}>
+    <a class="skip-link" href="#main">本文へ</a>
     {% include header.html %}
-    <main>
+    <main id="main">
       {% include content.html content=content %}
     </main>
     {% include footer.html %}

@@ -1,47 +1,42 @@
-- title: Cool Dataset
-  subtitle: a subtitle
-  group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - resource
+- title: TockyPrep
+  slug: tockyprep
+  task: 実験間でタイマー蛍光を比較する
+  description: TockyPrepは、実験間でタイマー蛍光を比較できるようにデータの前処理を標準化します。青と赤の蛍光を共通の尺度にそろえ、Timer AngleとTimer Intensityを求めます。領域ごとの定量には[TockyLocus](#tockylocus)を用います。
+  guide: https://monotockylab.github.io/TockyPrep/
+  repository: https://github.com/MonoTockyLab/TockyPrep
+  paper: https://doi.org/10.1186/s12859-025-06058-8
 
-- title: Cool Package
-  subtitle: a subtitle
-  group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - resource
+- title: TockyLocus
+  slug: tockylocus
+  task: 転写の開始や持続に対応する細胞の割合を測る
+  description: "[TockyPrep](#tockyprep)で前処理した青と赤の連続的な分布を、転写の開始や持続に対応する領域に分け、各領域にある細胞の割合を定量します。"
+  guide: https://monotockylab.github.io/TockyLocus/
+  repository: https://github.com/MonoTockyLab/TockyLocus
+  paper: https://doi.org/10.1093/biomethods/bpaf060
 
-- title: Cool Tutorial
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - resource
-    - publication
+- title: GatingTree
+  slug: gatingtree
+  task: 群間の違いを担う細胞を見つける
+  description: 多色フローサイトメトリーのために開発したGatingTreeは、どのマーカーの組み合わせで実験群の違いが現れるかを探索します。その結果をゲーティングに使えるので、見つかった細胞集団を次の実験で同定できます。
+  # Original artwork, © 2024 Masahiro Ono (小野昌弘), Apache License 2.0.
+  # https://github.com/MonoTockyLab/GatingTree/blob/main/vignettes/assets/GatingTree_logo.jpg
+  image: /images/gatingtree-turtle.jpg
+  guide: https://monotockylab.github.io/GatingTree/articles/GatingTree_Workflow.html
+  repository: https://github.com/MonoTockyLab/GatingTree
+  paper: https://doi.org/10.1002/cyto.a.24948
 
-- title: Cool Web App
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - software
+- title: TockyConvNet
+  slug: tockyconvnet
+  task: 条件による違いがタイマー蛍光の分布のどこに現れるかを調べる
+  description: TockyConvNetは、タイマー蛍光の分布を画像として解析し、実験条件による違いがどの細胞に現れるかを捉えます。Foxp3-Tockyへの応用では、Foxp3の転写が高頻度で起きる細胞に着目することで、転写調節領域CNS2の役割を明らかにしました。
+  guide: https://monotockylab.github.io/TockyConvNetPy/Workflow_CNS2.html
+  repository: https://github.com/MonoTockyLab/TockyConvNetPy
+  repository_r: https://github.com/MonoTockyLab/TockyConvNetR
+  paper: https://doi.org/10.1038/s41467-025-61279-y
 
-- title: Cool Web Server
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - software
+- title: CanonicalTockySeq
+  slug: canonicaltockyseq
+  task: 単一細胞の遺伝子発現に時間軸を与える
+  description: Tockyで測定した転写応答を時間の基準として、単一細胞RNAシーケンスのデータを解析します。これにより、抗原応答のどの段階で、どの遺伝子群が働くのかを調べられます。
+  guide: https://monotockylab.github.io/CanonicalTockySeq/
+  repository: https://github.com/MonoTockyLab/CanonicalTockySeq

@@ -1,23 +1,62 @@
-- id: doi:10.1371/journal.pcbi.1007128
+- id: doi:10.1083/jcb.201711048
   type: paper
-  description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  date: 2020-12-4
-  image: https://journals.plos.org/ploscompbiol/article/figure/image?size=inline&id=info:doi/10.1371/journal.pcbi.1007128.g001&rev=2
-  buttons:
-    - type: manubot
-      link: https://greenelab.github.io/meta-review/
-    - type: source
-      text: Manuscript Source
-      link: https://github.com/greenelab/meta-review
-    - type: website
-      link: http://manubot.org/
-  tags:
-    - open science
-    - collaboration
-  repo: greenelab/meta-review
-
-- id: doi:10.1016/j.csbj.2020.05.017
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S2001037020302804-gr1.jpg
-
-- id: doi:10.7554/eLife.32822
-  image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
+  link: https://doi.org/10.1083/jcb.201711048
+- id: doi:10.2142/biophysico.bppb-v21.s010
+  type: review
+  link: https://doi.org/10.2142/biophysico.bppb-v21.s010
+  date: '2024-02-16'
+- id: doi:10.1371/journal.ppat.1013866
+  type: paper
+  link: https://doi.org/10.1371/journal.ppat.1013866
+- id: doi:10.1172/JCI150472
+  type: paper
+  link: https://doi.org/10.1172/JCI150472
+- id: doi:10.1093/discim/kyae006
+  type: review
+  link: https://doi.org/10.1093/discim/kyae006
+  date: '2024-05-13'
+- id: doi:10.1093/jimmun/vkag141.456
+  type: abstract
+  link: https://doi.org/10.1093/jimmun/vkag141.456
+  title: In Vivo Dynamics of Memory CD8+ T Cell Activation Using a Fluorescent Timer
+    Protein of TCR Signaling
+- id: doi:10.1136/jitc-2021-004410
+  type: paper
+  link: https://doi.org/10.1136/jitc-2021-004410
+  date: '2022-03-25'
+- id: doi:10.64898/2026.03.10.710825
+  type: preprint
+  link: https://doi.org/10.64898/2026.03.10.710825
+  publisher: bioRxiv
+- id: doi:10.1242/dev.204255
+  type: paper
+  link: https://doi.org/10.1242/dev.204255
+  date: '2024-12-18'
+  title: A multidimensional toolkit for elucidating temporal trajectories in cell
+    development in vivo
+- id: doi:10.64898/2026.03.16.711988
+  type: preprint
+  link: https://doi.org/10.64898/2026.03.16.711988
+  publisher: bioRxiv
+- id: doi:10.15252/embj.201899013
+  type: paper
+  link: https://doi.org/10.15252/embj.201899013
+- id: doi:10.3389/fimmu.2020.589380
+  type: paper
+  link: https://doi.org/10.3389/fimmu.2020.589380
+- id: doi:10.1186/s12859-025-06058-8
+  type: paper
+  link: https://doi.org/10.1186/s12859-025-06058-8
+- id: doi:10.1093/biomethods/bpaf060
+  type: paper
+  link: https://doi.org/10.1093/biomethods/bpaf060
+  date: '2025-08-26'
+- id: doi:10.1002/cyto.a.24948
+  type: paper
+  link: https://doi.org/10.1002/cyto.a.24948
+  date: '2025-07-05'
+  title: 'GatingTree: Pathfinding Analysis of Group‐Specific Effects in Cytometry
+    Data'
+- id: doi:10.1038/s41467-025-61279-y
+  type: paper
+  link: https://doi.org/10.1038/s41467-025-61279-y

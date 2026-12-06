@@ -156,7 +156,7 @@ error:
 
 paper:
   icon: fa-solid fa-scroll
-  text: Paper
+  text: 原著論文
   tooltip: Paper
 
 book:
@@ -176,7 +176,7 @@ journal:
 
 preprint:
   icon: fa-regular fa-eye
-  text: Preprint
+  text: プレプリント
   tooltip: Preprint
 
 unpublished:
@@ -220,3 +220,9 @@ package:
   icon: fa-solid fa-box
   text: Package
   tooltip: Package
+
+review:
+  text: 総説
+
+abstract:
+  text: 学会抄録

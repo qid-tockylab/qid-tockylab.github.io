@@ -1,19 +1,12 @@
-# site properties and page defaults
-title: Lab Website Template
-subtitle: by the Greene Lab
-description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
-header: images/background.jpg
-footer: images/background.jpg
+title: QID-TockyLab
+subtitle: 定量免疫動態学分野
+description: 熊本大学 ヒトレトロウイルス学共同研究センター 定量免疫動態学分野。Nr4a3-Tockyを用いて、抗原に応答するT細胞の時間動態を調べています。
+lang: ja
+url: https://qid-tockylab.github.io
 proofer: false
 
-# site social media and other links
 links:
-  email: contact@your-lab.com
-  orcid: 0000-0001-8713-9213
-  google-scholar: ETJoidYAAAAJ
-  github: your-lab
-  twitter: YourLabHandle
-  youtube: YourLabChannel
+  github: QID-TockyLab
 
 ### jekyll settings
 
@@ -61,16 +54,15 @@ theme: null
 sass:
   sass_dir: _styles
 
-# force jekyll to include certain files/folders
-include:
-  - _styles
-  - _scripts
-
 # force jekyll to exclude certain files/folders
 exclude:
   - README.md
   - LICENSE.md
   - CITATION.cff
+  - CHANGELOG.md
+  - vendor
+  - Gemfile
+  - Gemfile.lock
 
 # configure jekyll spaceship
 jekyll-spaceship:
