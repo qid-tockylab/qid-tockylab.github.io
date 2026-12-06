@@ -1,32 +1,26 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17228741.svg)](https://doi.org/10.5281/zenodo.17228741)
+# QID-TockyLab · 定量免疫動態学分野
 
-<h1 align="center">Lab Website Template</h1>
-<p align="center">
-<img height="200" src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/images/share.jpg?raw=true" alt="Lab Website Template">
-</p>
+**Division of Quantitative Immunodynamics**  
+熊本大学 ヒトレトロウイルス学共同研究センター
 
-Lab Website Template (LWT) is an easy-to-use, flexible website template for labs.
-Spend less time worrying about managing a website and citations, and more time running your lab.
+[研究室ホームページ](https://qid-tockylab.github.io/)
 
-👇👇 **Get Started** 👇👇
+一つのウイルスに対する免疫応答には、抗原特異性の異なる多くのT細胞クローンが関わります。感染した組織では、あるT細胞が抗原に応答し始めたとき、別のT細胞はすでに刺激を繰り返し受け、さらに別の細胞では応答が収まりつつあります。こうした個々の細胞の活動が、集団としての感染防御や炎症をどのように形づくるのでしょうか。
 
-[**Documentation**](https://greene-lab.gitbook.io/lab-website-template-docs)
+<img src="images/qid-tocky-matte-silver.png" width="360" alt="Tockyの紋章。カメと鳥が青から赤へ変わる蛍光タイマーを囲む。">
 
-## Key Features
+私たちは、抗原認識に続くT細胞受容体（TCR）シグナルに着目し、生体内で個々のT細胞が応答する過程を測る技術「Nr4a3-Tocky（とき）」を開発しました。
 
-- 🤖 Based on Git, GitHub, and Jekyll.
-- 📜 Automatically generated citations from simple identifiers (DOI, PubMed, ORCID, and many more) using Manubot. E.g. `doi:1234/5678` -> `title`, `authors`, `publisher`, `date`, etc.
-- 🧱 A comprehensive and flexible suite of pre-made components (building blocks) for structuring and styling your website:
-  - Formatted tables, code blocks, figures, and other basic elements.
-  - Citations with thumbnails and other rich details.
-  - List large sets of data with flexible filters and components.
-  - ...many more
-- 👁️ Automatic pull request previews.
-- ⚙️ Easy and automated configuration.
-- 👥 Team member pages with bios, roles, and social media links.
-- 🖋️ Blog posts with tags and rich content.
-- 📱 Works and looks good on desktop and mobile.
-- 🤝 Great documentation and support (if we do say so ourselves).
-- ... and much more!
+[研究内容を見る](https://qid-tockylab.github.io/research/) · [Tockyで何を測るのか](https://qid-tockylab.github.io/methods/#reporter)
 
-![GitHub last commit](https://img.shields.io/github/last-commit/greenelab/lab-website-template)
+## 定量免疫動態学とは
+
+「動態」は、抗原に応答した個々のT細胞の遺伝子発現や表現型、機能が時間とともに変わり、その変化が集団としての免疫応答を形づくる過程を指します。「定量」という言葉には、こうした変化を実験で測り、AI・機械学習を活用しながらデータを読み解き、そこから次の問いを立てるという私たちの研究姿勢を込めています。
+
+Quantitative Immunodynamics (QID) · *Quantitativa Immunitatis Dynamica* · 定量免疫动态学 · 定量免疫動態學
+
+[研究業績](https://qid-tockylab.github.io/publications/) · [メンバー](https://qid-tockylab.github.io/team/) · [Contact](https://qid-tockylab.github.io/contact/)
+
+---
+
+このウェブサイトは [Greene Lab Website Template](https://github.com/greenelab/lab-website-template) を使用しています。
