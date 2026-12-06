@@ -14,7 +14,7 @@ description: 当分野の研究に関連する主な業績。論文、総説、�
 <div class="highlights">
   <a href="https://doi.org/10.1083/jcb.201711048"><span>Bendingら · 2018</span>T細胞が抗原に応答する時間と頻度を蛍光で読み取る</a>
   <a href="https://doi.org/10.1038/s41467-025-61279-y"><span>Irieら · 2025</span>機械学習でFoxp3の転写を支えるCNS2の働きを捉える</a>
-  <a href="https://doi.org/10.1371/journal.ppat.1013866"><span>Kurokawaら · 2026</span>感染した肺でウイルス特異的T細胞が応答する時期を調べる</a>
+  <a href="https://doi.org/10.1002/cyto.a.24948"><span>Ono · 2025</span>GatingTreeで実験群の違いを示す細胞集団を見つける</a>
 </div>
 
 {% include section.html %}
