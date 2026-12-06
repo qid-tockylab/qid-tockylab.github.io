@@ -1,3 +1,8 @@
+---
+title: 著作権・利用条件
+permalink: /content-notice/
+---
+
 # QID-TockyLab website content and reuse
 
 ## Original website content
