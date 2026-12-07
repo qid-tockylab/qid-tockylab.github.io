@@ -1,5 +1,10 @@
 <head>
   <meta charset="utf-8">
+  {% if jekyll.environment == 'production' %}
+  {% unless site.baseurl contains '/preview/' %}
+    {% include analytics.html %}
+  {% endunless %}
+{% endif %}
   {% include meta.html %}
   {% include styles.html %}
   <script src="{{ '/assets/navigation.js' | relative_url }}" defer></script>
