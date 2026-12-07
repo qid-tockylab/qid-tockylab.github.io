@@ -39,7 +39,7 @@ The site uses the [Greene Lab Website Template](https://github.com/greenelab/lab
 ## 定量免疫動態学分野について
 
 **定量免疫動態学分野**<br>
-熊本大学 ヒトレトロウイルス学共同研究センター
+[熊本大学 ヒトレトロウイルス学共同研究センター](https://kumamoto-u-jrchri.jp/)
 
 [研究室ホームページ（日本語）](https://qid-tockylab.github.io/)
 

@@ -16,5 +16,6 @@ layout: default
 {% endif %}
 <p class="back-link"><a href="{{ team_url | relative_url }}">{{ team_label }}</a></p>
 <h1>{{ display_name | escape }}</h1>
-<p class="member-role">{{ details.description | default: member.description | escape }}<br>{{ details.affiliation | default: member.affiliation | escape }}</p>
+{% assign affiliation = details.affiliation | default: member.affiliation %}
+<p class="member-role">{{ details.description | default: member.description | escape }}<br>{% include affiliation.html text=affiliation %}</p>
 {{ content }}

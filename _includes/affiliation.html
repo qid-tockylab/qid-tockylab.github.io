@@ -1,0 +1,3 @@
+{%- assign institution = site.data.interface.ja.institution | escape -%}
+{%- capture institution_link -%}<a href="{{ site.links.jrchri }}">{{ institution }}</a>{%- endcapture -%}
+{{- include.text | escape | replace: institution, institution_link -}}

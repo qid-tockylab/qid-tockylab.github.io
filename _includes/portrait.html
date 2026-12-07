@@ -7,9 +7,12 @@
   {% assign display_name = translated.title | default: include.name %}
   {% assign details = include.entry.en %}
 {% endif %}
-<a class="member-card" href="{{ profile_url | relative_url }}">
-  {% if include.image %}<img src="{{ include.image | relative_url }}" alt="" loading="lazy">{% endif %}
-  <span class="member-title">{{ display_name | escape }}</span>
-  <span>{{ details.description | default: include.description | escape }}</span>
-  <span class="affiliation">{{ details.affiliation | default: include.affiliation | escape }}</span>
-</a>
+{% assign affiliation = details.affiliation | default: include.affiliation %}
+<div class="member-entry">
+  <a class="member-card" href="{{ profile_url | relative_url }}">
+    {% if include.image %}<img src="{{ include.image | relative_url }}" alt="" loading="lazy">{% endif %}
+    <span class="member-title">{{ display_name | escape }}</span>
+    <span>{{ details.description | default: include.description | escape }}</span>
+  </a>
+  <span class="affiliation">{% include affiliation.html text=affiliation %}</span>
+</div>

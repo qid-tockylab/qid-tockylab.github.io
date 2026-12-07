@@ -7,7 +7,7 @@ description: 熊本大学 定量免疫動態学分野。抗原を認識した個
 
 <div class="opening">
   <div class="opening-heading">
-    <p class="institution">熊本大学 <span>ヒトレトロウイルス学共同研究センター</span></p>
+    <p class="institution"><a href="{{ site.links.jrchri }}">熊本大学 <span>ヒトレトロウイルス学共同研究センター</span></a></p>
     <h1>定量免疫動態学分野</h1>
     <p class="english-name" lang="en">Division of Quantitative Immunodynamics</p>
   </div>

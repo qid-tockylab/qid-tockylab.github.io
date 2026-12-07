@@ -152,7 +152,10 @@ figcaption { margin-top: .8rem; color: var(--muted); font-size: .9rem; line-heig
 }
 .search-box button:disabled { color: #61717a; border-color: #c9d3d7; }
 .search-info { margin-top: .5rem; color: var(--muted); }
-.member-card { display: grid; padding: 1.4rem 0; border-block: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+.member-entry { position: relative; padding: 1.4rem 0; border-block: 1px solid var(--line); }
+.member-card { display: grid; text-decoration: none; color: var(--ink); }
+.member-card::after { content: ""; position: absolute; inset: 0; }
+.member-entry .affiliation a { position: relative; }
 .member-title { color: var(--link); font: 600 1.55rem/1.6 var(--serif); }
 .affiliation, .member-role, .back-link { color: var(--muted); }
 .contact-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; }

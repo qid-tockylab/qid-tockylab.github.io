@@ -1,7 +1,7 @@
 <footer class="division-footer">
   <div>
     <a class="footer-title" href="{{ ui.home | relative_url }}">{{ site.title }}</a>
-    <span>{{ ui.institution }}<br>{{ ui.division }}</span>
+    <span>{% include affiliation.html text=ui.institution %}<br>{{ ui.division }}</span>
   </div>
   <div>
     <a href="{{ ui.notice_url | relative_url }}">{{ ui.notice }}</a>
