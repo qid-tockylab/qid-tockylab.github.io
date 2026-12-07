@@ -1,3 +1,5 @@
 {%- assign institution = site.data.interface.ja.institution | escape -%}
 {%- capture institution_link -%}<a href="{{ site.links.jrchri }}">{{ institution }}</a>{%- endcapture -%}
-{{- include.text | escape | replace: institution, institution_link -}}
+{%- assign institution_en = site.data.interface.en.institution | escape -%}
+{%- capture institution_link_en -%}<a href="{{ site.links.jrchri_en }}">{{ institution_en }}</a>{%- endcapture -%}
+{{- include.text | escape | replace: institution, institution_link | replace: institution_en, institution_link_en -}}

@@ -7,7 +7,7 @@ description: The Division of Quantitative Immunodynamics at Kumamoto University 
 
 <div class="opening">
   <div class="opening-heading">
-    <p class="institution">Joint Research Center for Human Retrovirus Infection, <span>Kumamoto University</span></p>
+    <p class="institution"><a href="{{ site.links.jrchri_en }}">Joint Research Center for Human Retrovirus Infection, <span>Kumamoto University</span></a></p>
     <h1>Division of Quantitative Immunodynamics</h1>
     <p class="english-name" lang="ja">定量免疫動態学分野</p>
   </div>

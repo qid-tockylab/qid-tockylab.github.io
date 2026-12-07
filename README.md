@@ -14,7 +14,7 @@ Visit **[qid-tockylab.github.io](https://qid-tockylab.github.io)** 🚀
 ## About
 
 **Division of Quantitative Immunodynamics**<br>
-Joint Research Center for Human Retrovirus Infection, Kumamoto University
+[Joint Research Center for Human Retrovirus Infection, Kumamoto University](https://kumamoto-u-jrchri.jp/en/)
 
 [Lab website in English](https://qid-tockylab.github.io/en/)
 

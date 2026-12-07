@@ -8,6 +8,7 @@ proofer: false
 links:
   github: qid-tockylab
   jrchri: https://kumamoto-u-jrchri.jp/
+  jrchri_en: https://kumamoto-u-jrchri.jp/en/
 
 ### jekyll settings
 
